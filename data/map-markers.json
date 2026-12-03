@@ -1038,51 +1038,6 @@
    "note": "The gun store with the red front. Its basement holds three green weapons lockers; one key opens one locker."
   },
   {
-   "id": "the-citadel",
-   "category": "fort",
-   "name": "The Citadel",
-   "grid": "B3",
-   "x": 20.625,
-   "y": 34.148,
-   "note": "Y-shaped stronghold in the prison yard with gantries, cell blocks, a furnace and high-value targets. One of the most dangerous spots in Hajin."
-  },
-  {
-   "id": "heavenly-luck-casino",
-   "category": "fort",
-   "name": "Heavenly Luck Casino",
-   "grid": "F4",
-   "x": 56.215,
-   "y": 43.741,
-   "note": "Multi-floor casino with gambling halls and an underground car park without power. Jin-Tae spawns here, and a DMZ Order asks you to mark 10 enemies inside with a Recon Drone."
-  },
-  {
-   "id": "admin-complex-no-2",
-   "category": "fort",
-   "name": "Admin Complex No. 2",
-   "grid": "B5",
-   "x": 15.382,
-   "y": 58.519,
-   "note": "The fortified heart of Chang-san Air Base. The bunker below is Extreme threat, and Operation Iron Citadel takes you through it."
-  },
-  {
-   "id": "re-education-center",
-   "category": "fort",
-   "name": "Re-Education Center",
-   "grid": "B7",
-   "x": 19.201,
-   "y": 72.481,
-   "note": "Bale's stronghold in Deadtown, a step up from the rest of the town."
-  },
-  {
-   "id": "rice-mill",
-   "category": "fort",
-   "name": "Rice Mill",
-   "grid": "D8",
-   "x": 37.569,
-   "y": 81.444,
-   "note": "Industrial mill that towers over Imjin Farmland and gives a long view across the fields."
-  },
-  {
    "id": "the-warden",
    "category": "lt",
    "name": "The Warden",
@@ -2350,33 +2305,6 @@
    "x": 80.139,
    "y": 66.815,
    "note": "We saw a Weapons Locker opened here 8 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
-  },
-  {
-   "id": "stronghold-mirae-general-hospital",
-   "category": "fort",
-   "name": "Mirae General Hospital Stronghold",
-   "grid": "F5",
-   "x": 58.299,
-   "y": 55.444,
-   "note": "The tac map marks Mirae General Hospital as a stronghold, with its own castle icon."
-  },
-  {
-   "id": "stronghold-nurigo-mall",
-   "category": "fort",
-   "name": "NuriGO Mall Stronghold",
-   "grid": "H6",
-   "x": 71.181,
-   "y": 61.926,
-   "note": "The tac map marks NuriGO Mall as a stronghold, with its own castle icon."
-  },
-  {
-   "id": "stronghold-cheonwang-peak-array",
-   "category": "fort",
-   "name": "Cheonwang Peak Array Stronghold",
-   "grid": "E6",
-   "x": 50.208,
-   "y": 67.704,
-   "note": "The tac map marks the Cheonwang Peak Array summit as a stronghold, with its own castle icon."
   },
   {
    "id": "spawn-1",

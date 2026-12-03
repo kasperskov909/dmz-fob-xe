@@ -66,12 +66,6 @@
     "icon": "safe"
   },
   {
-    "id": "fort",
-    "label": "Stronghold",
-    "colour": "#FF5A36",
-    "icon": "fort"
-  },
-  {
     "id": "lt",
     "label": "Lieutenant",
     "colour": "#E0473F",
