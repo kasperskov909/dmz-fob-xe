@@ -44,7 +44,7 @@ const { chromium } = loadPlaywright();
 const browser = await chromium.launch();
 const modes = {};
 try {
-  for (const [w, h] of [[2560, 720], [720, 2560], [1280, 720]]) {
+  for (const [w, h] of [[2560, 720], [720, 2560]]) {
     const page = await browser.newPage({ viewport: { width: w, height: h } });
     await page.goto(url, { waitUntil: "load" });
     for (const tab of ["map", "printer", "guides"]) {

@@ -41,19 +41,17 @@ python -m http.server 8080 --directory <widget-dir>
 
 ## Screenshots
 
-Map tab at 2560x720, 1280x720 and 720x2560:
+Map tab at 2560x720 and 720x2560 (the widget only runs in the Extra Large size; smaller sizes show a "resize to Extra Large" message):
 
 ![Map 2560x720](docs/screenshots/map-2560x720.png)
-![Map 1280x720](docs/screenshots/map-1280x720.png)
 ![Map 720x2560](docs/screenshots/map-720x2560.png)
 
 Map tab with the info sheet open on the F5 Hospital Chemical Lockers pin:
 
 ![Map open 2560x720](docs/screenshots/map-open-2560x720.png)
-![Map open 1280x720](docs/screenshots/map-open-1280x720.png)
 ![Map open 720x2560](docs/screenshots/map-open-720x2560.png)
 
-Regenerate all tab/viewport shots (nine, plus three map-open) with `npx --yes -p playwright node tools/screenshots.mjs` (see `tools/screenshots.mjs`).
+Regenerate all tab/viewport shots (six, plus two map-open) with `npx --yes -p playwright node tools/screenshots.mjs` (see `tools/screenshots.mjs`).
 
 ## Data sources and Credits
 

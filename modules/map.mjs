@@ -153,8 +153,6 @@ export async function init(panelEl) {
 
   let markersMeta = null;
   if (!Array.isArray(markers)) { markersMeta = markers; markers = markers.markers || []; }
-  const counts = {};
-  for (const m of markers) counts[m.category] = (counts[m.category] || 0) + 1;
   pinBounds = L.latLngBounds(markers.map((m) => [2700 * (1 - m.y / 100), 2880 * m.x / 100]));
   const groups = {};
   const colours = {}, icons = {}, labels = {};
@@ -259,23 +257,6 @@ export async function init(panelEl) {
   map.on("zoomend", scalePins);
   refit();
   scalePins();
-  function rarityKey() {
-    const box = el("div", "map-rarity");
-    box.setAttribute("role", "list");
-    box.setAttribute("aria-label", "Key rarity colours");
-    for (const [name, col] of Object.entries(rarity)) {
-      const it = el("span", "map-rarity-item");
-      it.setAttribute("role", "listitem");
-      const dot = el("span", "map-rarity-dot"); dot.style.setProperty("--c", col);
-      it.append(dot, document.createTextNode(name));
-      box.append(it);
-    }
-    const u = el("span", "map-rarity-item");
-    u.setAttribute("role", "listitem");
-    u.append(el("span", "map-rarity-dot is-dashed"), document.createTextNode("Unverified"));
-    box.append(u);
-    return box;
-  }
   for (const c of legend) {
     const b = el("button", "map-chip");
     b.type = "button";
@@ -283,13 +264,12 @@ export async function init(panelEl) {
     b.setAttribute("aria-pressed", "true");
     const sw = el("span", "map-swatch"); sw.style.setProperty("--c", c.colour);
     sw.append(makeIcon(iconFor(c.id)));
-    b.append(sw, el("span", "map-chip-label", c.label), el("span", "map-chip-count", String(counts[c.id] || 0)));
+    b.append(sw, el("span", "map-chip-label", c.label));
     b.addEventListener("click", () => {
       const on = b.getAttribute("aria-pressed") !== "true";
       b.setAttribute("aria-pressed", on ? "true" : "false");
       if (on) groups[c.id].addTo(map); else { map.removeLayer(groups[c.id]); if (sel && sel.m.category === c.id) closeSheet(false); }
     });
     legendEl.append(b);
-    if (c.id === "key") legendEl.append(rarityKey());
   }
 }
