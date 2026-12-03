@@ -21,3 +21,8 @@
 @media (max-width: 400px) {
   .tab { font-size: 17px; letter-spacing: 0.02em; padding-left: 4px; padding-right: 4px; }
 }
+#app[hidden] { display: none; }
+#size-gate { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 16px; text-align: center; background: var(--bg); color: var(--text-dim); font-size: 18px; }
+#size-gate[hidden] { display: none; }
+.size-gate-title { margin: 0; color: var(--accent); font-size: 22px; font-weight: 700; }
+#size-gate p { margin: 0; }

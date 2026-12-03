@@ -41,19 +41,17 @@ python -m http.server 8080 --directory <widget-dir>
 
 ## Screenshots
 
-Map tab at 2560x720, 1280x720 and 720x2560:
+Map tab at 2560x720 and 720x2560 (the widget only runs in the Extra Large size; smaller sizes show a "resize to Extra Large" message):
 
 ![Map 2560x720](docs/screenshots/map-2560x720.png)
-![Map 1280x720](docs/screenshots/map-1280x720.png)
 ![Map 720x2560](docs/screenshots/map-720x2560.png)
 
 Map tab with the info sheet open on the F5 Hospital Chemical Lockers pin:
 
 ![Map open 2560x720](docs/screenshots/map-open-2560x720.png)
-![Map open 1280x720](docs/screenshots/map-open-1280x720.png)
 ![Map open 720x2560](docs/screenshots/map-open-720x2560.png)
 
-Regenerate all tab/viewport shots (nine, plus three map-open) with `npx --yes -p playwright node tools/screenshots.mjs` (see `tools/screenshots.mjs`).
+Regenerate all tab/viewport shots (six, plus two map-open) with `npx --yes -p playwright node tools/screenshots.mjs` (see `tools/screenshots.mjs`).
 
 ## Data sources and Credits
 
@@ -61,7 +59,7 @@ Credits:
 
 - Icons: all map and legend icons are our own inline SVG drawings (`modules/map-icons.mjs`), not the site's art.
 - DMZ map: codcentral.net, https://codcentral.net/blog/mw4-dmz-map/. Map imagery belongs to its respective owners.
-- Key pin positions (78 pins, category `key`): grid cell and position taken from codcentral.net (same page) on 2026-11-25, used at the project maintainer's decision, who is clearing it with the site owner. Key names, descriptions, rarities and verified flags are also taken from codcentral.net (same page, same clearance status); the unverified note and the extra detail lines are our own wording. The other 16 pins (gun stores, lockers, exfils and so on) are placed and authored by us. `data/map-markers.json` holds 94 pins in total.
+- Map pins (272 in `data/map-markers.json`): positions, grid cells, names and descriptions of the 78 key pins (taken 2026-11-25) and of every other Hajin pin (taken 2026-12-03: spawns, exfils, safes, lockers, ammo caches, POIs and the rest) come from codcentral.net (same page), used at the project maintainer's decision, who is clearing it with the site owner. Key rarities and verified flags are from there too; the unverified note and the extra key detail lines are our own wording. The two gun stores sit at the positions of the Gun Store Weapons Locker key pins. X01 interior pins (3D Printer, Keycard Encoders, Hidden Stash, floor connectors) are not on the Hajin map and are left out.
 - Printer recipes and item data, from the `sources` list in `data/printer-items.json`:
   - allthings.how, "MW4 DMZ where to find Electronic Sensors and High-Tenacity Fibers": https://allthings.how/mw4-dmz-where-to-find-electronic-sensors-and-high-tenacity-fibers/
   - Gamerfuzion, "MW4 DMZ 3D Printer Guide, first six recipes": https://www.gamerfuzion.com/modern-warfare-4-dmz-3d-printer-crafting-recipes-costs-resources-ingredients/

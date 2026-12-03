@@ -1,4 +1,4 @@
-.printer { --r-common: var(--text-dim); --r-uncommon: var(--accent); --r-rare: #5aa9e6; --r-legendary: var(--warn); --r-unknown: var(--border); overflow: hidden; display: flex; flex-direction: column; padding: 0; }
+.printer { --r-common: var(--text-dim); --r-uncommon: var(--accent); --r-rare: #5aa9e6; --r-epic: #a970ff; --r-legendary: var(--warn); --r-unknown: var(--border); overflow: hidden; display: flex; flex-direction: column; padding: 0; }
 .pr-root { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: var(--gap); }
 .pr-search { flex: none; width: 100%; min-height: 64px; padding: 0 20px; font: inherit; font-size: var(--fs-base); color: var(--text); background: var(--bg); border: 2px solid var(--border); border-radius: var(--radius); }
 .pr-search::placeholder { color: var(--text-dim); }
@@ -14,6 +14,7 @@
 .pr-item[data-rarity="common"] { --rc: var(--r-common); }
 .pr-item[data-rarity="uncommon"] { --rc: var(--r-uncommon); }
 .pr-item[data-rarity="rare"] { --rc: var(--r-rare); }
+.pr-item[data-rarity="epic"] { --rc: var(--r-epic); }
 .pr-item[data-rarity="legendary"] { --rc: var(--r-legendary); }
 .pr-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .pr-name { font-size: 28px; font-weight: 700; line-height: 1.15; }

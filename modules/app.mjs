@@ -38,8 +38,17 @@ tabs.forEach((t, i) => {
 function updateOrientation() {
   app.dataset.orientation = window.innerWidth >= window.innerHeight ? "landscape" : "portrait";
 }
-window.addEventListener("resize", updateOrientation);
+// Size gate: the widget only works in the Extra Large slot (about 2536x696, either orientation).
+const gate = document.getElementById("size-gate");
+function updateSize() {
+  const long = Math.max(window.innerWidth, window.innerHeight), short = Math.min(window.innerWidth, window.innerHeight);
+  const xl = long >= 2400 && short >= 640;
+  gate.hidden = xl;
+  app.hidden = !xl;
+}
+window.addEventListener("resize", () => { updateOrientation(); updateSize(); });
 updateOrientation();
+updateSize();
 
 const saved = tabs.find((t) => t.id === load());
 select(saved || tabs[0], false);
