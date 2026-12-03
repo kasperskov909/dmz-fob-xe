@@ -24,64 +24,16 @@
     "icon": "locker"
   },
   {
-    "id": "exfil",
-    "label": "Exfil",
-    "colour": "#39C7E6",
-    "icon": "exfil"
-  },
-  {
     "id": "spawn",
     "label": "Spawns",
     "colour": "#5FD37A",
     "icon": "spawn"
   },
   {
-    "id": "compound",
-    "label": "Compounds",
-    "colour": "#C9B48A",
-    "icon": "compound"
-  },
-  {
     "id": "bank",
     "label": "Banks",
     "colour": "#4FB37E",
     "icon": "bank"
-  },
-  {
-    "id": "police",
-    "label": "Police Stations",
-    "colour": "#4B7BE5",
-    "icon": "police"
-  },
-  {
-    "id": "clinic",
-    "label": "Clinics",
-    "colour": "#3DBE7A",
-    "icon": "clinic"
-  },
-  {
-    "id": "fire",
-    "label": "Fire Stations",
-    "colour": "#E8642C",
-    "icon": "fire"
-  },
-  {
-    "id": "hunt",
-    "label": "Hunt Towers",
-    "colour": "#B07CFF",
-    "icon": "hunt"
-  },
-  {
-    "id": "sam",
-    "label": "SAM Sites",
-    "colour": "#F2994A",
-    "icon": "sam"
-  },
-  {
-    "id": "gas",
-    "label": "Gas Stations",
-    "colour": "#7FB2A0",
-    "icon": "gas"
   },
   {
     "id": "chem",
@@ -108,28 +60,10 @@
     "icon": "hidden"
   },
   {
-    "id": "x01",
-    "label": "X01 Entrance",
-    "colour": "#FFD000",
-    "icon": "x01"
-  },
-  {
-    "id": "bounty",
-    "label": "Bounty Station",
-    "colour": "#D6C34A",
-    "icon": "bounty"
-  },
-  {
     "id": "safe",
     "label": "Safe",
     "colour": "#F2B544",
     "icon": "safe"
-  },
-  {
-    "id": "poi",
-    "label": "Major POI",
-    "colour": "#FFD000",
-    "icon": "poi"
   },
   {
     "id": "fort",
@@ -142,18 +76,6 @@
     "label": "Lieutenant",
     "colour": "#E0473F",
     "icon": "lt"
-  },
-  {
-    "id": "uav",
-    "label": "UAV Tower",
-    "colour": "#3FA9F5",
-    "icon": "uav"
-  },
-  {
-    "id": "ammo",
-    "label": "Ammo Cache",
-    "colour": "#9AA5B1",
-    "icon": "ammo"
   },
   {
     "id": "hcache",
