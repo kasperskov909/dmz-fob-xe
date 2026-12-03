@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-03",
-  "methodology": "Compiled from public MW4 DMZ guides via web search and fetch. Recipe data from Gaming ProMax; POI-level locations from allthings.how and games.gg; rarity tiers from Gaming ProMax and Gamerfuzion. Entries with only generic tier-level location text, or a single weak source, are marked confidence low. The Destructoid page returned 403, so its entry relies on a search-result summary. Not verified in game. Control Units, Nitro Compounds, Regional Combat Notes and others had no location data found and are omitted. Rarity update 2026-12-03: Epic is inferred from the games.gg X01 legendary recipes, which pair an Epic ingredient (Volatile Explosives, Nylon Laminate, Turned Components, Power Regulator) with a Rare one (Binding Catalyst, Nylon Cloth, Structural Alloy, CPU); Nylon Cloth and Structural Alloy are Rare as the maintainer confirmed in game. No page states a rarity colour.",
+  "methodology": "Compiled from public MW4 DMZ guides via web search and fetch. Recipe data from Gaming ProMax; POI-level locations from allthings.how and games.gg; rarity tiers from Gaming ProMax and Gamerfuzion. Entries with only generic tier-level location text, or a single weak source, are marked confidence low. The Destructoid page returned 403, so its entry relies on a search-result summary. Not verified in game. Control Units, Nitro Compounds, Regional Combat Notes and others had no location data found and are omitted. Rarity update 2026-12-03: Epic is inferred from the games.gg X01 legendary recipes, which pair an Epic ingredient (Volatile Explosives, Nylon Laminate, Turned Components, Power Regulator) with a Rare one (Binding Catalyst, Nylon Cloth, Structural Alloy, CPU); Nylon Cloth and Structural Alloy are Rare and Comms Module is Epic, as the maintainer confirmed in game. No page states a rarity colour.",
   "sources": [
     {
       "id": "allthings",
@@ -501,7 +501,7 @@
       "id": "comms-module",
       "name": "Comms Module",
       "category": "refined component",
-      "rarity": "unknown",
+      "rarity": "epic",
       "locations": [
         {
           "area": "Deadtown (east)",
