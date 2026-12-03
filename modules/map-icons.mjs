@@ -31,7 +31,35 @@ const PATHS = {
   // bullet on a base
   ammo: `<path ${F} d="M12 2.4c2.6 2 3.7 4.6 3.7 7.1V16H8.3V9.5c0-2.5 1.1-5.1 3.7-7.1zM7.5 18h9v3.4h-9z"/>`,
   // chest with arched lid and latch
-  cache: `<path ${S} d="M3.5 11V10a6 6 0 0 1 6-6h5a6 6 0 0 1 6 6v1M3.5 11h17M3.5 11v9.5h17V11"/><rect x="10.4" y="9.6" width="3.2" height="5" rx="0.8" ${F}/>`
+  cache: `<path ${S} d="M3.5 11V10a6 6 0 0 1 6-6h5a6 6 0 0 1 6 6v1M3.5 11h17M3.5 11v9.5h17V11"/><rect x="10.4" y="9.6" width="3.2" height="5" rx="0.8" ${F}/>`,
+  // parachute drop into a ring
+  spawn: `<path ${S} d="M4 10a8 8 0 0 1 16 0zM4 10l8 8M20 10l-8 8M12 10v8"/><circle cx="12" cy="20.5" r="1.4" ${F}/>`,
+  // fenced military compound
+  compound: `<path ${S} d="M3.5 21V8l4-3 4 3 4-3 5 3v13zM3.5 13h17M9 8v13M15 8v13"/>`,
+  // coin with a dollar bar
+  bank: `<circle cx="12" cy="12" r="9" ${S}/><path ${S} d="M14.6 9.2c-.5-1-1.5-1.5-2.6-1.5-1.5 0-2.6.8-2.6 2 0 3 5.4 1.5 5.4 4.4 0 1.2-1.1 2-2.8 2-1.2 0-2.3-.5-2.8-1.6M12 5.5v2.2M12 16.3v2.2"/>`,
+  // shield badge
+  police: `<path ${S} d="M12 2.8l7.5 2.7v6c0 4.6-3.1 8-7.5 9.7-4.4-1.7-7.5-5.1-7.5-9.7v-6z"/><path ${F} d="M12 7.6l1.2 2.5 2.7.4-2 1.9.5 2.7-2.4-1.3-2.4 1.3.5-2.7-2-1.9 2.7-.4z"/>`,
+  // medical cross
+  clinic: `<path ${F} d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>`,
+  // flame
+  fire: `<path ${F} d="M12.4 2.5c.4 3-1.4 4.4-2.8 6-1.3 1.5-2.1 3-2.1 5a5.9 5.9 0 0 0 11.8.4c0-2.4-1.3-3.9-2.3-5-.2 1.2-.7 2-1.4 2.4.4-3.3-.2-6.7-3.2-8.8zM12 20a2.6 2.6 0 0 1-2.6-2.6c0-1.6 1.3-2.2 2.2-3.5.7 1.1 3 1.7 3 3.5A2.6 2.6 0 0 1 12 20z" fill-rule="evenodd"/>`,
+  // watchtower with a cab on top
+  hunt: `<path ${S} d="M6 21 9 11h6l3 10M9 11l6 10M15 11l-6 10M7 11V6h10v5M12 6V3"/>`,
+  // radar dish
+  sam: `<path ${S} d="M4 14a8 8 0 0 0 8 8M4 14a8 8 0 0 1 8-8l8 8-8 8"/><path ${S} d="M11 13l8-8M12 21v2"/>`,
+  // fuel pump
+  gas: `<path ${S} d="M5 21V4.5h9V21M3.5 21h12M5 10h9M14 8h2.5a2 2 0 0 1 2 2v7a1.5 1.5 0 0 0 3 0V9l-3-3"/>`,
+  // lab flask
+  chem: `<path ${S} d="M9.5 3h5M10.5 3v6L5 19.2a1.6 1.6 0 0 0 1.4 2.3h11.2a1.6 1.6 0 0 0 1.4-2.3L13.5 9V3"/><path ${S} d="M7.6 15h8.8"/>`,
+  // supply crate with a parachute
+  drop: `<path ${S} d="M4 8a8 8 0 0 1 16 0zM4 8l6 7M20 8l-6 7"/><rect x="8.5" y="15" width="7" height="6" rx="0.8" ${F}/>`,
+  // crashed drone with a smoke trail
+  drone: `<path ${S} d="M4 20l5-5M15 9l5-5"/><circle cx="12" cy="12" r="2.4" ${F}/><path ${S} d="M7 7l2.6 2.6M14.4 14.4 17 17M17 7l-2.6 2.6M9.6 14.4 7 17"/>`,
+  // door with a keypad dot
+  hidden: `<path ${S} d="M6 21.5V3.5h12v18M3.5 21.5h17"/><circle cx="14.5" cy="12.5" r="1.2" ${F}/>`,
+  // lift: box with up and down arrows
+  x01: `<rect x="4" y="3" width="16" height="18" rx="2" ${S}/><path ${F} d="M12 6.2 15 10H9zM12 17.8 9 14h6z"/>`
 };
 
 /** Build a decorative svg element for an icon name. */

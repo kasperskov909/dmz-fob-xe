@@ -6,7 +6,7 @@ const IMG_URL = "https://codcentral.net/assets/library/mw4/dmz/map/hajin-map-288
 const FALLBACK_URL = "assets/map/hajin-grid.svg";
 const FULL_MAP_URL = "https://codcentral.net/blog/mw4-dmz-map/";
 const TIMEOUT_MS = 8000;
-const ATTRIBUTION = 'Map image: <a href="' + FULL_MAP_URL + '" target="_blank" rel="noopener">CODCentral.net (codcentral.net/blog/mw4-dmz-map)</a> | Markers: FOB widget authors | Call of Duty is a trademark of Activision';
+const ATTRIBUTION = 'Map image: <a href="' + FULL_MAP_URL + '" target="_blank" rel="noopener">CODCentral.net (codcentral.net/blog/mw4-dmz-map)</a> | Pins: CODCentral.net | Call of Duty is a trademark of Activision';
 
 async function loadJson(url) {
   const r = await fetch(url);

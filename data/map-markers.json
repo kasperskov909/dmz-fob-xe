@@ -1,153 +1,10 @@
 {
  "_meta": {
-  "keys": "Key pins, names, rarity, verified flag and descriptions were taken from codcentral.net/blog/mw4-dmz-map on 2026-11-25 with the site owner's clearance pending. Pin colour is the site's per-rarity colour (see rarityColours). Other pins are authored by the FOB widget authors.",
-  "coordinates": "x,y are percent of the 2880x2700 map image from the left and top edges."
+  "keys": "Key pins, names, rarity, verified flag and descriptions were taken from codcentral.net/blog/mw4-dmz-map on 2026-11-25 with the site owner's clearance pending. Pin colour is the site's per-rarity colour (see rarityColours).",
+  "coordinates": "x,y are percent of the 2880x2700 map image from the left and top edges.",
+  "pins": "Non-key pins (every Hajin map pin except keys; X01 interior pins such as the 3D Printer are not on this map) were taken from codcentral.net/blog/mw4-dmz-map on 2026-12-03 under the same clearance status. The two gun stores use the positions of the two Gun Store Weapons Locker key pins."
  },
  "markers": [
-  {
-   "id": "m1",
-   "category": "gunstore",
-   "name": "Gun Store, west village",
-   "grid": "E4",
-   "x": 45,
-   "y": 38.89,
-   "note": "Weapons shop in the western village."
-  },
-  {
-   "id": "m2",
-   "category": "gunstore",
-   "name": "Gun Store, north wharf",
-   "grid": "I6",
-   "x": 85,
-   "y": 61.11,
-   "note": "Weapons shop on the northern wharf."
-  },
-  {
-   "id": "m3",
-   "category": "wlocker",
-   "name": "Weapons Locker, west",
-   "grid": "D3",
-   "x": 35,
-   "y": 27.78,
-   "note": "Locker cluster near the western ridge."
-  },
-  {
-   "id": "m4",
-   "category": "wlocker",
-   "name": "Weapons Locker, east",
-   "grid": "H7",
-   "x": 75,
-   "y": 72.22,
-   "note": "Locker cluster in the eastern district."
-  },
-  {
-   "id": "m5",
-   "category": "bwlocker",
-   "name": "Basic Locker, centre",
-   "grid": "F5",
-   "x": 55,
-   "y": 50,
-   "note": "Basic locker near the middle of the map."
-  },
-  {
-   "id": "m7",
-   "category": "exfil",
-   "name": "Exfil, north",
-   "grid": "F1",
-   "x": 55,
-   "y": 5.56,
-   "note": "Extraction point at the northern edge."
-  },
-  {
-   "id": "m8",
-   "category": "exfil",
-   "name": "Exfil, south",
-   "grid": "G9",
-   "x": 65,
-   "y": 94.44,
-   "note": "Extraction point at the southern edge."
-  },
-  {
-   "id": "m9",
-   "category": "printer",
-   "name": "3D Printer, south west",
-   "grid": "B7",
-   "x": 15,
-   "y": 72.22,
-   "note": "Printer location."
-  },
-  {
-   "id": "m10",
-   "category": "bounty",
-   "name": "Bounty Station, centre",
-   "grid": "E6",
-   "x": 45,
-   "y": 61.11,
-   "note": "Bounty contract terminal."
-  },
-  {
-   "id": "m11",
-   "category": "safe",
-   "name": "Safe, east",
-   "grid": "J4",
-   "x": 95,
-   "y": 38.89,
-   "note": "Safe location."
-  },
-  {
-   "id": "m12",
-   "category": "poi",
-   "name": "Major POI, north east",
-   "grid": "H2",
-   "x": 75,
-   "y": 16.67,
-   "note": "Large point of interest."
-  },
-  {
-   "id": "m13",
-   "category": "fort",
-   "name": "Stronghold, centre east",
-   "grid": "G5",
-   "x": 65,
-   "y": 50,
-   "note": "Fortified area."
-  },
-  {
-   "id": "m14",
-   "category": "lt",
-   "name": "Lieutenant, west",
-   "grid": "B3",
-   "x": 15,
-   "y": 27.78,
-   "note": "Lieutenant patrol area."
-  },
-  {
-   "id": "m15",
-   "category": "uav",
-   "name": "UAV Tower, north west",
-   "grid": "C2",
-   "x": 25,
-   "y": 16.67,
-   "note": "Radar tower."
-  },
-  {
-   "id": "m16",
-   "category": "ammo",
-   "name": "Ammo Cache, south east",
-   "grid": "I8",
-   "x": 85,
-   "y": 83.33,
-   "note": "Ammo crates."
-  },
-  {
-   "id": "m17",
-   "category": "hcache",
-   "name": "Hidden Cache, centre west",
-   "grid": "D6",
-   "x": 35,
-   "y": 61.11,
-   "note": "Concealed stash."
-  },
   {
    "id": "k01",
    "category": "key",
@@ -1161,6 +1018,3237 @@
    "info": "Opens the old barber shop in the row of shops on the south side of Songdo Wharf, the grey double door under the pink nail salon sign. Military lockers, MINA MS41 crates, military bags and lots of armor plates.",
    "detail": "Key: field loot. Door found and opened in our own run; position from our minimap.",
    "colour": "#4aa3ff"
+  },
+  {
+   "id": "gunstore-1",
+   "category": "gunstore",
+   "name": "Gun Store, west Cheongun Village",
+   "grid": "E4",
+   "x": 49.549,
+   "y": 42.778,
+   "note": "Gun store across the street from the police station. Its basement holds three green weapons lockers; one key opens one locker."
+  },
+  {
+   "id": "gunstore-2",
+   "category": "gunstore",
+   "name": "Gun Store, north Songdo Wharf",
+   "grid": "I6",
+   "x": 79.931,
+   "y": 66.963,
+   "note": "The gun store with the red front. Its basement holds three green weapons lockers; one key opens one locker."
+  },
+  {
+   "id": "14th-political-prison",
+   "category": "poi",
+   "name": "14th Political Prison",
+   "grid": "C3",
+   "x": 22.5,
+   "y": 32.667,
+   "note": "Walled plateau with a watchtower on every corner and the Y-shaped Citadel in the yard. The Warden holds the mess hall with a riot shield."
+  },
+  {
+   "id": "chang-san-air-base",
+   "category": "poi",
+   "name": "Chang-san Air Base",
+   "grid": "B5",
+   "x": 15.069,
+   "y": 57.185,
+   "note": "Air base built into a granite hillside, with an underground bunker that is bigger than the base above it. Operation Iron Citadel runs through it."
+  },
+  {
+   "id": "deadtown",
+   "category": "poi",
+   "name": "Deadtown",
+   "grid": "B7",
+   "x": 22.222,
+   "y": 73.593,
+   "note": "Deserted NK farming town with a clinic, a bounty station and a Lieutenant Hunt Tower. Bale holds the Re-Education Center."
+  },
+  {
+   "id": "imjin-farmland",
+   "category": "poi",
+   "name": "Imjin Farmland",
+   "grid": "D7",
+   "x": 34.549,
+   "y": 76.259,
+   "note": "Rice fields, farms and rail lines around the big Rice Mill on the border between North and South. Also a Multiplayer Combat Outpost map."
+  },
+  {
+   "id": "cheongun-village",
+   "category": "poi",
+   "name": "Cheongun Village",
+   "grid": "F4",
+   "x": 51.944,
+   "y": 46.407,
+   "note": "The northernmost South Korean village, split by the border crossing to Russia. The Heavenly Luck Casino is here, and so is Jin-Tae."
+  },
+  {
+   "id": "haneul-nuclear-reactor",
+   "category": "poi",
+   "name": "Haneul Nuclear Reactor",
+   "grid": "I4",
+   "x": 79.097,
+   "y": 43.741,
+   "note": "Reactor island with heavy radiation, worst inside the facility. Bring radiation gear and a gas mask. The Chemist spawns here and Operation Fallen Ember goes inside."
+  },
+  {
+   "id": "mirae-general-hospital",
+   "category": "poi",
+   "name": "Mirae General Hospital",
+   "grid": "F5",
+   "x": 58.333,
+   "y": 53.481,
+   "note": "The main hospital of Hajin, with triage tents and military barracks around it, next to a train station on the edge of the city. The Doctor waits in the parking garage."
+  },
+  {
+   "id": "nurigo-mall",
+   "category": "poi",
+   "name": "NuriGO Mall",
+   "grid": "H6",
+   "x": 70.694,
+   "y": 60.741,
+   "note": "Shopping district with a courtyard, light wells and an elevator down to the underground mall. There is no power down there, so bring NVGs. We ran into the Deathstalker Commander around here."
+  },
+  {
+   "id": "cheonwang-peak-array",
+   "category": "poi",
+   "name": "Cheonwang Peak Array",
+   "grid": "F6",
+   "x": 49.931,
+   "y": 66.0,
+   "note": "The biggest telecom array in Hajin, on a flat summit surrounded by forest and boulders. Iskra holds it, and Gorani roams the woods to the south."
+  },
+  {
+   "id": "the-grid",
+   "category": "poi",
+   "name": "The Grid",
+   "grid": "G6",
+   "x": 65.451,
+   "y": 66.0,
+   "note": "Walled business district with DBN Headquarters (Roze), the Netshin Tech Complex (Jang-ui, 15th floor) and the Hanex Bank tower. The toughest part of Hajin City."
+  },
+  {
+   "id": "songdo-wharf",
+   "category": "poi",
+   "name": "Songdo Wharf",
+   "grid": "I7",
+   "x": 78.75,
+   "y": 72.259,
+   "note": "Quiet wharf on the east side of Hajin City, between the reactor and the south fork of the river."
+  },
+  {
+   "id": "wolves-stadium",
+   "category": "poi",
+   "name": "Wolves Stadium",
+   "grid": "G7",
+   "x": 60.833,
+   "y": 75.519,
+   "note": "Baseball stadium district with a police station, a clinic and Compound Echo nearby. Also a Multiplayer Combat Outpost map."
+  },
+  {
+   "id": "hajin-river-heights",
+   "category": "poi",
+   "name": "Hajin River Heights",
+   "grid": "G8",
+   "x": 67.326,
+   "y": 81.185,
+   "note": "Residential blocks and narrow shopping streets in the south of Hajin City, home of The Scavenger."
+  },
+  {
+   "id": "the-citadel",
+   "category": "fort",
+   "name": "The Citadel",
+   "grid": "B3",
+   "x": 20.625,
+   "y": 34.148,
+   "note": "Y-shaped stronghold in the prison yard with gantries, cell blocks, a furnace and high-value targets. One of the most dangerous spots in Hajin."
+  },
+  {
+   "id": "heavenly-luck-casino",
+   "category": "fort",
+   "name": "Heavenly Luck Casino",
+   "grid": "F4",
+   "x": 56.215,
+   "y": 43.741,
+   "note": "Multi-floor casino with gambling halls and an underground car park without power. Jin-Tae spawns here, and a DMZ Order asks you to mark 10 enemies inside with a Recon Drone."
+  },
+  {
+   "id": "admin-complex-no-2",
+   "category": "fort",
+   "name": "Admin Complex No. 2",
+   "grid": "B5",
+   "x": 15.382,
+   "y": 58.519,
+   "note": "The fortified heart of Chang-san Air Base. The bunker below is Extreme threat, and Operation Iron Citadel takes you through it."
+  },
+  {
+   "id": "re-education-center",
+   "category": "fort",
+   "name": "Re-Education Center",
+   "grid": "B7",
+   "x": 19.201,
+   "y": 72.481,
+   "note": "Bale's stronghold in Deadtown, a step up from the rest of the town."
+  },
+  {
+   "id": "rice-mill",
+   "category": "fort",
+   "name": "Rice Mill",
+   "grid": "D8",
+   "x": 37.569,
+   "y": 81.444,
+   "note": "Industrial mill that towers over Imjin Farmland and gives a long view across the fields."
+  },
+  {
+   "id": "the-warden",
+   "category": "lt",
+   "name": "The Warden",
+   "grid": "B3",
+   "x": 20.729,
+   "y": 35.852,
+   "note": "Around the 14th Political Prison: inside The Citadel, at the mess hall or in the container yard on the south side. SMG and a riot shield."
+  },
+  {
+   "id": "bale",
+   "category": "lt",
+   "name": "Bale",
+   "grid": "B7",
+   "x": 19.306,
+   "y": 73.852,
+   "note": "Re-Education Center in Deadtown. Bale can also spawn in the bunker under Chang-san Air Base."
+  },
+  {
+   "id": "jin-tae",
+   "category": "lt",
+   "name": "Jin-Tae",
+   "grid": "F4",
+   "x": 56.25,
+   "y": 45.037,
+   "note": "Heavenly Luck Casino in Cheongun Village, on the first floor or either side of the ground floor. SMG and a lot of guards."
+  },
+  {
+   "id": "the-doctor",
+   "category": "lt",
+   "name": "The Doctor",
+   "grid": "F5",
+   "x": 58.229,
+   "y": 55.704,
+   "note": "Mirae General Hospital, on floor 1 or in the parking lot in front of it."
+  },
+  {
+   "id": "the-chemist",
+   "category": "lt",
+   "name": "The Chemist",
+   "grid": "H4",
+   "x": 76.007,
+   "y": 44.333,
+   "note": "Haneul Nuclear Reactor, at the edge of the red radiation zone with a big group of guards. Bring a gas mask or a hazmat suit."
+  },
+  {
+   "id": "iskra",
+   "category": "lt",
+   "name": "Iskra",
+   "grid": "F6",
+   "x": 51.111,
+   "y": 68.148,
+   "note": "Always in the staircase of the main building at Cheonwang Peak Array. Screamer Mines in the building mean she spawned."
+  },
+  {
+   "id": "gorani",
+   "category": "lt",
+   "name": "Gorani",
+   "grid": "F7",
+   "x": 53.16,
+   "y": 72.926,
+   "note": "Forest camp south of Cheonwang Peak Array. He also spawns at a camp near Mujin Pass, and fills his camp with decoys."
+  },
+  {
+   "id": "jang-ui",
+   "category": "lt",
+   "name": "Jang-ui",
+   "grid": "G6",
+   "x": 64.097,
+   "y": 64.778,
+   "note": "Netshin Tech Complex, on the 15th floor."
+  },
+  {
+   "id": "roze",
+   "category": "lt",
+   "name": "Roze",
+   "grid": "G6",
+   "x": 67.361,
+   "y": 64.741,
+   "note": "On the roof of DBN Headquarters in The Grid."
+  },
+  {
+   "id": "the-scavenger",
+   "category": "lt",
+   "name": "The Scavenger",
+   "grid": "G7",
+   "x": 69.271,
+   "y": 76.481,
+   "note": "Drives an LTV in loops around Hajin River Heights, Expressway No. 1, Tong-il Village or Deadtown. Shoot the LTV and he gets out."
+  },
+  {
+   "id": "lost-supply-drop-1",
+   "category": "drop",
+   "name": "Lost Supply Drop B6",
+   "grid": "B6",
+   "x": 14.861,
+   "y": 65.63,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Rock outcrop south of Chang-san Air Base, northwest of Deadtown."
+  },
+  {
+   "id": "lost-supply-drop-2",
+   "category": "drop",
+   "name": "Lost Supply Drop C7",
+   "grid": "C7",
+   "x": 29.271,
+   "y": 71.926,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Under the blue Hajin River bridge at the second pillar, on the North Korea border."
+  },
+  {
+   "id": "lost-supply-drop-3",
+   "category": "drop",
+   "name": "Lost Supply Drop H5",
+   "grid": "H5",
+   "x": 76.458,
+   "y": 51.0,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. In the woods at the southwest corner of the Compound Delta fence."
+  },
+  {
+   "id": "lost-supply-drop-4",
+   "category": "drop",
+   "name": "Lost Supply Drop D4",
+   "grid": "D4",
+   "x": 38.333,
+   "y": 46.259,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. This spot comes from our Orders page 10 map and is the one we have not re-checked in a run yet."
+  },
+  {
+   "id": "lost-supply-drop-5",
+   "category": "drop",
+   "name": "Lost Supply Drop E8",
+   "grid": "E8",
+   "x": 44.375,
+   "y": 86.0,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Forest road between the two bridge ends east of the Imjin Farmland compound."
+  },
+  {
+   "id": "lost-supply-drop-6",
+   "category": "drop",
+   "name": "Lost Supply Drop E7",
+   "grid": "E7",
+   "x": 46.181,
+   "y": 73.556,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Road between Cheonwang Peak Array and Daesong Ridge, by the farmhouses."
+  },
+  {
+   "id": "lost-supply-drop-7",
+   "category": "drop",
+   "name": "Lost Supply Drop F6",
+   "grid": "F6",
+   "x": 53.715,
+   "y": 64.444,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Mujin Pass, between the gas station and Cheonwang Peak Array."
+  },
+  {
+   "id": "lieutenant-hunt-tower-d3",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "D3",
+   "x": 38.333,
+   "y": 34.815,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-b7",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "B7",
+   "x": 17.847,
+   "y": 77.519,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-g4",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "G4",
+   "x": 67.674,
+   "y": 47.556,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-f7",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "F7",
+   "x": 57.361,
+   "y": 71.667,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-h8",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "H8",
+   "x": 75.764,
+   "y": 80.778,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-g8",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "G8",
+   "x": 67.014,
+   "y": 88.259,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "lieutenant-hunt-tower-i5",
+   "category": "hunt",
+   "name": "Lieutenant Hunt Tower",
+   "grid": "I5",
+   "x": 79.34,
+   "y": 56.852,
+   "note": "Climb it and use the terminal at the top to mark the nearest Lieutenant on your map. A DMZ Order on page 2 asks for one."
+  },
+  {
+   "id": "uav-tower-b3",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "B3",
+   "x": 19.514,
+   "y": 32.852,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-b5",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "B5",
+   "x": 12.5,
+   "y": 53.704,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-b7",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "B7",
+   "x": 21.493,
+   "y": 68.222,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-d7",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "D7",
+   "x": 36.354,
+   "y": 69.741,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-d8",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "D8",
+   "x": 37.222,
+   "y": 85.259,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-e4",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "E4",
+   "x": 49.931,
+   "y": 44.222,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-g4",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "G4",
+   "x": 61.528,
+   "y": 44.444,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-h4",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "H4",
+   "x": 72.847,
+   "y": 44.111,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-g5",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "G5",
+   "x": 60.313,
+   "y": 56.815,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-h5",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "H5",
+   "x": 72.535,
+   "y": 58.0,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-e6",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "E6",
+   "x": 48.785,
+   "y": 68.148,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-f8",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "F8",
+   "x": 59.271,
+   "y": 79.407,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-h8",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "H8",
+   "x": 70.972,
+   "y": 81.037,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "uav-tower-i7",
+   "category": "uav",
+   "name": "UAV Tower",
+   "grid": "I7",
+   "x": 80.521,
+   "y": 73.556,
+   "note": "Activate it for a side op, DMZ Cash and a pulse that reveals nearby Operators and enemies. The Scout trait Overwatch keeps it running."
+  },
+  {
+   "id": "sam-site-b5",
+   "category": "sam",
+   "name": "SAM Site",
+   "grid": "B5",
+   "x": 12.431,
+   "y": 54.222,
+   "note": "SAM site at Chang-san Air Base, marked in orange on the tac map. Capture one for a side op. Operation Iron Citadel asks you to capture one."
+  },
+  {
+   "id": "sam-site-b5-2",
+   "category": "sam",
+   "name": "SAM Site",
+   "grid": "B5",
+   "x": 20.208,
+   "y": 58.444,
+   "note": "SAM site at Chang-san Air Base, marked in orange on the tac map. Capture one for a side op. Operation Iron Citadel asks you to capture one."
+  },
+  {
+   "id": "sam-site-b6",
+   "category": "sam",
+   "name": "SAM Site",
+   "grid": "B6",
+   "x": 12.604,
+   "y": 59.889,
+   "note": "SAM site at Chang-san Air Base, marked in orange on the tac map. Capture one for a side op. Operation Iron Citadel asks you to capture one."
+  },
+  {
+   "id": "police-station-d3",
+   "category": "police",
+   "name": "Police Station",
+   "grid": "D3",
+   "x": 36.25,
+   "y": 28.778,
+   "note": "Blue building with several rooms to clear and often roof access. Look for military gear and a locked Armory. DMZ Orders page 5 sends you inside one."
+  },
+  {
+   "id": "police-station-c5",
+   "category": "police",
+   "name": "Police Station",
+   "grid": "C5",
+   "x": 28.368,
+   "y": 48.63,
+   "note": "Blue building with several rooms to clear and often roof access. Look for military gear and a locked Armory. DMZ Orders page 5 sends you inside one."
+  },
+  {
+   "id": "police-station-f4",
+   "category": "police",
+   "name": "Police Station",
+   "grid": "F4",
+   "x": 51.528,
+   "y": 43.333,
+   "note": "Blue building with several rooms to clear and often roof access. Look for military gear and a locked Armory. DMZ Orders page 5 sends you inside one."
+  },
+  {
+   "id": "police-station-h5",
+   "category": "police",
+   "name": "Police Station",
+   "grid": "H5",
+   "x": 72.118,
+   "y": 58.37,
+   "note": "Blue building with several rooms to clear and often roof access. Look for military gear and a locked Armory. DMZ Orders page 5 sends you inside one."
+  },
+  {
+   "id": "police-station-g7",
+   "category": "police",
+   "name": "Police Station",
+   "grid": "G7",
+   "x": 63.993,
+   "y": 76.259,
+   "note": "Blue building with several rooms to clear and often roof access. Look for military gear and a locked Armory. DMZ Orders page 5 sends you inside one."
+  },
+  {
+   "id": "clinic-d3",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "D3",
+   "x": 36.389,
+   "y": 38.63,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-c4",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "C4",
+   "x": 30.521,
+   "y": 46.296,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-b5",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "B5",
+   "x": 16.319,
+   "y": 56.148,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-f4",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "F4",
+   "x": 51.736,
+   "y": 47.963,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-d5",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "D5",
+   "x": 40.59,
+   "y": 53.0,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-e7",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "E7",
+   "x": 43.958,
+   "y": 71.704,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-f7",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "F7",
+   "x": 57.361,
+   "y": 76.0,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "clinic-b7",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "B7",
+   "x": 17.986,
+   "y": 73.481,
+   "note": "Small clinic with a green facade and medical loot. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "fire-station-c2",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "C2",
+   "x": 24.306,
+   "y": 22.259,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "fire-station-c5",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "C5",
+   "x": 27.708,
+   "y": 50.259,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "fire-station-c6",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "C6",
+   "x": 23.75,
+   "y": 63.519,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "fire-station-e4",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "E4",
+   "x": 49.722,
+   "y": 47.852,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "fire-station-h6",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "H6",
+   "x": 74.444,
+   "y": 63.037,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "fire-station-d8",
+   "category": "fire",
+   "name": "Fire Station",
+   "grid": "D8",
+   "x": 34.757,
+   "y": 86.926,
+   "note": "Brick in the North, modern in the South, with enemies inside. DMZ Orders page 7 asks you to locate one."
+  },
+  {
+   "id": "compound-foxtrot",
+   "category": "compound",
+   "name": "Compound Foxtrot",
+   "grid": "B4",
+   "x": 17.535,
+   "y": 46.222,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders."
+  },
+  {
+   "id": "compound-alpha",
+   "category": "compound",
+   "name": "Compound Alpha",
+   "grid": "E7",
+   "x": 45.59,
+   "y": 78.222,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders."
+  },
+  {
+   "id": "compound-bravo",
+   "category": "compound",
+   "name": "Compound Bravo",
+   "grid": "F8",
+   "x": 52.778,
+   "y": 84.593,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders. We cracked a safe here that held Regional Combat Notes."
+  },
+  {
+   "id": "compound-charlie",
+   "category": "compound",
+   "name": "Compound Charlie",
+   "grid": "D5",
+   "x": 37.5,
+   "y": 50.111,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders."
+  },
+  {
+   "id": "compound-delta",
+   "category": "compound",
+   "name": "Compound Delta",
+   "grid": "H5",
+   "x": 75.938,
+   "y": 53.0,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders. A tunnel from here leads toward the reactor."
+  },
+  {
+   "id": "compound-echo",
+   "category": "compound",
+   "name": "Compound Echo",
+   "grid": "G7",
+   "x": 67.535,
+   "y": 77.926,
+   "note": "Fortified military position with tougher enemies, better loot and often an armored vehicle. Clearing one counts for Clear a Compound in DMZ Orders."
+  },
+  {
+   "id": "bounty-station",
+   "category": "bounty",
+   "name": "Bounty Station: Deadtown",
+   "grid": "B7",
+   "x": 21.597,
+   "y": 69.926,
+   "note": "Bounty station in Deadtown, marked with a money bag and a skull on the tac map."
+  },
+  {
+   "id": "ammo-and-armor-cache-b3",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "B3",
+   "x": 21.111,
+   "y": 35.815,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-b4",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "B4",
+   "x": 17.118,
+   "y": 46.333,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-b5",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "B5",
+   "x": 17.847,
+   "y": 55.0,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-b6",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "B6",
+   "x": 12.917,
+   "y": 61.926,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-b7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "B7",
+   "x": 20.278,
+   "y": 72.667,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-d5",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "D5",
+   "x": 37.951,
+   "y": 49.926,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-d5-2",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "D5",
+   "x": 39.965,
+   "y": 56.0,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f4",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F4",
+   "x": 51.84,
+   "y": 45.444,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f4-2",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F4",
+   "x": 54.34,
+   "y": 43.963,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f4-3",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F4",
+   "x": 55.868,
+   "y": 43.63,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f4-4",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F4",
+   "x": 56.076,
+   "y": 47.815,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f5",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F5",
+   "x": 56.875,
+   "y": 54.704,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-i4",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "I4",
+   "x": 81.458,
+   "y": 40.741,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-h4",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "H4",
+   "x": 78.229,
+   "y": 42.37,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-h5",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "H5",
+   "x": 76.458,
+   "y": 52.333,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-h6",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "H6",
+   "x": 71.319,
+   "y": 60.037,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-h6-2",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "H6",
+   "x": 71.528,
+   "y": 66.815,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-g7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "G7",
+   "x": 67.326,
+   "y": 68.852,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-g7-2",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "G7",
+   "x": 64.236,
+   "y": 70.926,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-h7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "H7",
+   "x": 73.229,
+   "y": 74.556,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-i7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "I7",
+   "x": 81.563,
+   "y": 73.074,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-g7-3",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "G7",
+   "x": 61.25,
+   "y": 77.074,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-g8",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "G8",
+   "x": 68.403,
+   "y": 83.222,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-d7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "D7",
+   "x": 35.139,
+   "y": 70.741,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-e7",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "E7",
+   "x": 46.076,
+   "y": 78.037,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f8",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F8",
+   "x": 53.16,
+   "y": 84.148,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-d8",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "D8",
+   "x": 31.944,
+   "y": 79.889,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-d8-2",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "D8",
+   "x": 38.438,
+   "y": 80.704,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "gas-station-d2",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "D2",
+   "x": 33.576,
+   "y": 27.037,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-d4",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "D4",
+   "x": 33.715,
+   "y": 44.667,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-c5",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "C5",
+   "x": 28.194,
+   "y": 51.407,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-c6",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "C6",
+   "x": 21.701,
+   "y": 66.556,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-b7",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "B7",
+   "x": 15.972,
+   "y": 75.778,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-d8",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "D8",
+   "x": 36.111,
+   "y": 87.222,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-e9",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "E9",
+   "x": 46.424,
+   "y": 92.63,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-e4",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "E4",
+   "x": 47.153,
+   "y": 47.556,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-g4",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "G4",
+   "x": 62.847,
+   "y": 46.074,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-h5",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "H5",
+   "x": 70.417,
+   "y": 49.889,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-d6",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "D6",
+   "x": 39.167,
+   "y": 61.444,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-f6",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "F6",
+   "x": 54.896,
+   "y": 62.852,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-g6",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "G6",
+   "x": 64.271,
+   "y": 60.037,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-h5-2",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "H5",
+   "x": 73.646,
+   "y": 58.222,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-f7",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "F7",
+   "x": 51.354,
+   "y": 77.222,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-f8",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "F8",
+   "x": 59.34,
+   "y": 78.889,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-h7",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "H7",
+   "x": 73.507,
+   "y": 72.741,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "gas-station-i6",
+   "category": "gas",
+   "name": "Gas Station",
+   "grid": "I6",
+   "x": 82.153,
+   "y": 67.481,
+   "note": "Repair and refuel cars and helicopters, and fill Gas Cans. A DMZ Order on page 8 sends you to one."
+  },
+  {
+   "id": "marine-gas-station-c2",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "C2",
+   "x": 25.972,
+   "y": 20.889,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "marine-gas-station-f4",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "F4",
+   "x": 56.701,
+   "y": 38.296,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "marine-gas-station-i4",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "I4",
+   "x": 86.181,
+   "y": 46.148,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "marine-gas-station-i7",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "I7",
+   "x": 87.049,
+   "y": 72.519,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "marine-gas-station-g8",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "G8",
+   "x": 63.125,
+   "y": 85.852,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "marine-gas-station-g9",
+   "category": "gas",
+   "name": "Marine Gas Station",
+   "grid": "G9",
+   "x": 65.625,
+   "y": 94.815,
+   "note": "Jetty with two pumps to repair and refuel boats."
+  },
+  {
+   "id": "lost-supply-drop-8",
+   "category": "drop",
+   "name": "Lost Supply Drop F4",
+   "grid": "F4",
+   "x": 53.194,
+   "y": 42.111,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Street northwest of the Heavenly Luck Casino block in Cheongun Village. Seen once as a pinged drop icon; not walked yet."
+  },
+  {
+   "id": "lost-supply-drop-9",
+   "category": "drop",
+   "name": "Lost Supply Drop F5",
+   "grid": "F5",
+   "x": 57.5,
+   "y": 53.63,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Inside Mirae General Hospital: the crate falls through the glass roof into the ground floor waiting room with the teal chairs. Seen on four videos."
+  },
+  {
+   "id": "lost-supply-drop-10",
+   "category": "drop",
+   "name": "Lost Supply Drop I6",
+   "grid": "I6",
+   "x": 83.542,
+   "y": 58.741,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. The southern rock islet of the Oamsik Turtle Islands, off the reactor peninsula. Seen on the minimap."
+  },
+  {
+   "id": "safe-1",
+   "category": "safe",
+   "name": "Safe: Compound Foxtrot",
+   "grid": "B4",
+   "x": 17.083,
+   "y": 46.185,
+   "note": "Office in the compound building, safe on the floor by the desk. Inside on our run or on video: Valuables. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-2",
+   "category": "safe",
+   "name": "Safe: The Citadel",
+   "grid": "B3",
+   "x": 22.222,
+   "y": 34.852,
+   "note": "Tiled office next to a wooden sideboard with a CRT TV. Inside on our run or on video: Not opened by us. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-3",
+   "category": "safe",
+   "name": "Safe: Compound Charlie, main building",
+   "grid": "D5",
+   "x": 38.333,
+   "y": 49.63,
+   "note": "Wooden room under the cracked screen, green crates beside it. Inside on our run or on video: Infantry Invasion Plans, a calculator, a VHS and $1,000. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-4",
+   "category": "safe",
+   "name": "Safe: Compound Charlie, second office",
+   "grid": "D5",
+   "x": 38.16,
+   "y": 49.926,
+   "note": "Office with the window on the radio mast, keyboard on the floor. Inside on our run or on video: Three valuables and $850. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-5",
+   "category": "safe",
+   "name": "Safe: Haejeok Radio Station",
+   "grid": "D6",
+   "x": 37.083,
+   "y": 66.889,
+   "note": "Handprint safe at the back of the server room; needs the station key. Inside on our run or on video: Not opened by us. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-6",
+   "category": "safe",
+   "name": "Safe: Deadtown house",
+   "grid": "B7",
+   "x": 19.653,
+   "y": 70.407,
+   "note": "Living room of a house, under the window between sofa and dresser. Inside on our run or on video: Mission item on our run, plus valuables. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-7",
+   "category": "safe",
+   "name": "Safe: Imjin Farmland farmhouse",
+   "grid": "D8",
+   "x": 32.118,
+   "y": 81.185,
+   "note": "Room with a steel wall rack and a folding chair, safe under the rack. Inside on our run or on video: Mission item on our run, plus valuables. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-8",
+   "category": "safe",
+   "name": "Safe: Rice Mill, Hoesik Supply Room",
+   "grid": "D8",
+   "x": 38.611,
+   "y": 85.222,
+   "note": "Behind the Hoesik Supply Room key door in the southernmost office block. Inside on our run or on video: Valuables and a Medium Weapon Backpack recipe on video. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-9",
+   "category": "safe",
+   "name": "Safe: Compound Bravo",
+   "grid": "F8",
+   "x": 52.708,
+   "y": 84.259,
+   "note": "Upstairs office with windows all round, safe under the desk by the window. Inside on our run or on video: An Ultra Gold Bar worth $25,000, Regional Combat Notes, two documents and $100. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-10",
+   "category": "safe",
+   "name": "Safe: NuriGO West",
+   "grid": "G6",
+   "x": 66.111,
+   "y": 60.852,
+   "note": "Back room of a shop unit, under the pinboard next to the bin and lockers. Inside on our run or on video: Three valuables and $400. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-11",
+   "category": "safe",
+   "name": "Safe: Wolves Stadium",
+   "grid": "G7",
+   "x": 64.722,
+   "y": 72.259,
+   "note": "White tiled building next to the stadium, under the ground floor stairs. Inside on our run or on video: Mission item on our run, two valuables and Infantry Invasion Plans. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-12",
+   "category": "safe",
+   "name": "Safe: Construction Zone",
+   "grid": "H6",
+   "x": 74.653,
+   "y": 68.63,
+   "note": "Wooden room by the road, safe in the corner at the window on the parked cars. Inside on our run or on video: Mission item on our run, valuables and cash. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-13",
+   "category": "safe",
+   "name": "Safe: Compound Delta",
+   "grid": "H5",
+   "x": 76.354,
+   "y": 52.963,
+   "note": "Big army tent on a plywood floor, safe just inside the entrance on the left. Inside on our run or on video: Valuables; a Defibrillator came out on video. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "safe-14",
+   "category": "safe",
+   "name": "Safe: Haneul Nuclear Reactor, southeast",
+   "grid": "I5",
+   "x": 82.431,
+   "y": 50.0,
+   "note": "Industrial hall with a green floor outside the fence, safe by the crate at the stairs. Inside on our run or on video: Valuables. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-15",
+   "category": "safe",
+   "name": "Safe: Compound Alpha",
+   "grid": "E7",
+   "x": 46.458,
+   "y": 77.815,
+   "note": "Compound Alpha, the office in the big northeast building: monitor wall, green crates, safe under the monitors. Inside on video: valuables. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video (two channels, same pixel)."
+  },
+  {
+   "id": "safe-16",
+   "category": "safe",
+   "name": "Safe: Compound Echo",
+   "grid": "G8",
+   "x": 67.986,
+   "y": 79.111,
+   "note": "A green keypad safe in a sandbagged military room at Compound Echo, next to the stacked crates. Inside on our run: Regional Combat Notes, an Encrypted Archive and Ballistic Flight Logs. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed from our own run."
+  },
+  {
+   "id": "crashed-drone-1",
+   "category": "drone",
+   "name": "Crashed Drone: Imjin Farmland, north road",
+   "grid": "D7",
+   "x": 39.063,
+   "y": 77.519,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. On the dirt road at the north edge of the rice fields, next to an army truck. Inside the UAV Hatch: Electronic Sensors and an Encrypted Archive. Looted by us. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "crashed-drone-2",
+   "category": "drone",
+   "name": "Crashed Drone: South Fork, Hajin River",
+   "grid": "D8",
+   "x": 32.813,
+   "y": 87.185,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. Open grass on the south bank of the river bend, southwest of the Rice Mill. Inside the UAV Hatch: A Control Unit and metals. Seen on video. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "crashed-drone-3",
+   "category": "drone",
+   "name": "Crashed Drone: Mujin Pass",
+   "grid": "E6",
+   "x": 48.194,
+   "y": 62.111,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. In the woods south-southwest of the Mujin Pass label, between a hut and a concrete slab. Inside the UAV Hatch: Not looted by us. Pinged on our tac map, not looted. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "crashed-drone-4",
+   "category": "drone",
+   "name": "Crashed Drone: Songdo Pier",
+   "grid": "I7",
+   "x": 86.042,
+   "y": 75.259,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. On the concrete sea wall of the pier building at the end of the walkway. Inside the UAV Hatch: Not looted by us. Pinged on our tac map, not looted. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "crashed-drone-5",
+   "category": "drone",
+   "name": "Crashed Drone: Cheongun Outskirts",
+   "grid": "E4",
+   "x": 41.146,
+   "y": 44.556,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. Wreck on the wooded hill by the watchtower and the burnt-out tank. Not confirmed as a lootable drone yet. Inside the UAV Hatch: Unknown. Not confirmed yet. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "crashed-drone-6",
+   "category": "drone",
+   "name": "Crashed Drone: Wolves Stadium, under the monorail",
+   "grid": "F7",
+   "x": 57.118,
+   "y": 75.037,
+   "note": "A crashed drone spot for the Loot Crashed Drone side op. In the grass under the monorail west of Wolves Stadium, between the concrete pillars. Seen in our own run with the Crashed Drone Recovery ping. Like supply drops, not every spot has a drone every match."
+  },
+  {
+   "id": "exfil-1",
+   "category": "exfil",
+   "name": "Exfil: Jayon Warehouses",
+   "grid": "B2",
+   "x": 15.139,
+   "y": 23.926,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-2",
+   "category": "exfil",
+   "name": "Exfil: Revolution Dam",
+   "grid": "D3",
+   "x": 36.111,
+   "y": 30.889,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-3",
+   "category": "exfil",
+   "name": "Exfil: Tong-il Village",
+   "grid": "D4",
+   "x": 38.403,
+   "y": 39.481,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-4",
+   "category": "exfil",
+   "name": "Exfil: Tong-il Village",
+   "grid": "D4",
+   "x": 35.139,
+   "y": 41.667,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 3 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-5",
+   "category": "exfil",
+   "name": "Exfil: Russian Border Crossing (East)",
+   "grid": "G4",
+   "x": 63.854,
+   "y": 45.815,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-6",
+   "category": "exfil",
+   "name": "Exfil: Pyonghwa Village",
+   "grid": "C4",
+   "x": 30.486,
+   "y": 47.444,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-7",
+   "category": "exfil",
+   "name": "Exfil: Cheongun Outskirts",
+   "grid": "E4",
+   "x": 46.285,
+   "y": 48.259,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 2 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-8",
+   "category": "exfil",
+   "name": "Exfil: Chang-san Air Base",
+   "grid": "B5",
+   "x": 16.007,
+   "y": 50.0,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-9",
+   "category": "exfil",
+   "name": "Exfil: Cheongun Village",
+   "grid": "E5",
+   "x": 46.944,
+   "y": 51.519,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 3 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-10",
+   "category": "exfil",
+   "name": "Exfil: Chang-san Air Base",
+   "grid": "C5",
+   "x": 24.826,
+   "y": 57.407,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 3 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-11",
+   "category": "exfil",
+   "name": "Exfil: Chang-san Air Base",
+   "grid": "B6",
+   "x": 20.139,
+   "y": 58.852,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-12",
+   "category": "exfil",
+   "name": "Exfil: Imjin Suburb",
+   "grid": "D6",
+   "x": 38.681,
+   "y": 59.889,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-13",
+   "category": "exfil",
+   "name": "Exfil: Chang-san Air Base",
+   "grid": "B6",
+   "x": 14.063,
+   "y": 60.852,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-14",
+   "category": "exfil",
+   "name": "Exfil: Imjin Suburb",
+   "grid": "C6",
+   "x": 27.743,
+   "y": 61.667,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 2 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-15",
+   "category": "exfil",
+   "name": "Exfil: Construction Zone",
+   "grid": "H6",
+   "x": 72.674,
+   "y": 66.926,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-16",
+   "category": "exfil",
+   "name": "Exfil: Deadtown",
+   "grid": "B7",
+   "x": 15.208,
+   "y": 71.296,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-17",
+   "category": "exfil",
+   "name": "Exfil: Wolves Stadium",
+   "grid": "G7",
+   "x": 62.708,
+   "y": 71.926,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-18",
+   "category": "exfil",
+   "name": "Exfil: Songdo Pier",
+   "grid": "I7",
+   "x": 88.194,
+   "y": 73.0,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-19",
+   "category": "exfil",
+   "name": "Exfil: Songdo Pier",
+   "grid": "I7",
+   "x": 85.694,
+   "y": 73.889,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-20",
+   "category": "exfil",
+   "name": "Exfil: Wolves Stadium",
+   "grid": "G7",
+   "x": 60.903,
+   "y": 74.741,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-21",
+   "category": "exfil",
+   "name": "Exfil: Wolves Stadium",
+   "grid": "G7",
+   "x": 61.667,
+   "y": 77.444,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 1 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-22",
+   "category": "exfil",
+   "name": "Exfil: Wolves Stadium",
+   "grid": "F8",
+   "x": 57.708,
+   "y": 83.0,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 2 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "exfil-23",
+   "category": "exfil",
+   "name": "Exfil: Hajin River Heights",
+   "grid": "F8",
+   "x": 57.986,
+   "y": 87.333,
+   "note": "One of the fixed exfil spots on Hajin. Every match activates three or four of them, so this one is live in some matches and not in others; it showed up in 3 of the 12 deployments we mapped. Check your tac map for the exfil door icon."
+  },
+  {
+   "id": "safe-17",
+   "category": "safe",
+   "name": "Safe: Compound Echo, underground store",
+   "grid": "G7",
+   "x": 68.194,
+   "y": 78.296,
+   "note": "The concrete store behind the green door below the compound. Second Echo safe, under the sandbagged room. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-18",
+   "category": "safe",
+   "name": "Safe: Cheonwang Peak Array, northwest office",
+   "grid": "E6",
+   "x": 48.854,
+   "y": 66.148,
+   "note": "Wooden office with the cracked monitor wall in the northwest building. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-19",
+   "category": "safe",
+   "name": "Safe: Cheonwang Peak Array, south office",
+   "grid": "E6",
+   "x": 50.0,
+   "y": 68.111,
+   "note": "Office with the orange wooden floor and bookcases on the south side; an Ultra Gold Bar came out on video. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-20",
+   "category": "safe",
+   "name": "Safe: Cheonwang Peak Array, server room",
+   "grid": "F6",
+   "x": 50.625,
+   "y": 68.074,
+   "note": "Dark server room with binders in the southeast building; a Gold Bar came out on video. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-21",
+   "category": "safe",
+   "name": "Safe: Compound Bravo, container",
+   "grid": "F8",
+   "x": 53.194,
+   "y": 84.481,
+   "note": "Inside a green shipping container on the east side of the compound. Second Bravo safe, below the watchtower office. Compound safes are there every match. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on video."
+  },
+  {
+   "id": "safe-22",
+   "category": "safe",
+   "name": "Safe: Pyeonghwa Village",
+   "grid": "C5",
+   "x": 28.785,
+   "y": 50.63,
+   "note": "House next to the gas station on the west side of the village. Inside on our run or on video: not recorded yet. Crack it for the Crack Safe side op or the Robbery order. Position confirmed on our own run."
+  },
+  {
+   "id": "safe-23",
+   "category": "safe",
+   "name": "Safe: Heavenly Luck Casino, Counting Room",
+   "grid": "F4",
+   "x": 56.944,
+   "y": 44.0,
+   "note": "Two Safes stacked on top of each other inside the Counting Room of the Heavenly Luck Casino, in the room with the deposit boxes behind the steel door. You need the Counting Room Vault key to get in. We saw them opened 8 times in DMZ gameplay video and opened both in our own run. Position registered from the minimap."
+  },
+  {
+   "id": "safe-24",
+   "category": "safe",
+   "name": "Safe: Hanex Branch Bank, Wolves Stadium",
+   "grid": "G8",
+   "x": 60.035,
+   "y": 80.037,
+   "note": "In the vault of the Hanex Branch Bank just south of Wolves Stadium; needs the Bank Branch Vault Access keycard. The vault we opened had two safes. We saw it opened 10 times in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-25",
+   "category": "safe",
+   "name": "Safe: Hanex Branch Bank, north Songdo Wharf",
+   "grid": "I7",
+   "x": 80.938,
+   "y": 69.037,
+   "note": "In the vault of the Hanex Branch Bank in north Songdo Wharf; needs the Bank Branch Vault Access keycard. We saw it opened 10 times in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-26",
+   "category": "safe",
+   "name": "Safe: Hanex Branch Bank, Cheongun Village",
+   "grid": "F4",
+   "x": 54.201,
+   "y": 47.778,
+   "note": "In the vault of the Hanex Branch Bank on the main road through Cheongun Village; needs the Bank Branch Vault Access keycard. Two safes inside. We opened this vault ourselves. Position registered from the minimap."
+  },
+  {
+   "id": "safe-27",
+   "category": "safe",
+   "name": "Safe: Hanex Bank tower, Guard Station",
+   "grid": "G6",
+   "x": 69.201,
+   "y": 66.37,
+   "note": "In the Hanex Guard Station, the guard room one floor below the roof of the Hanex Bank tower; needs the Hanex Guard Station key. We saw it opened 5 times in DMZ gameplay video and opened it ourselves. Position registered from the minimap."
+  },
+  {
+   "id": "safe-28",
+   "category": "safe",
+   "name": "Safe: NuriGO Mall shop",
+   "grid": "G5",
+   "x": 68.924,
+   "y": 57.148,
+   "note": "Shop unit with a tiled floor near NuriGO Mall, safe against the wall. We saw it opened once in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-29",
+   "category": "safe",
+   "name": "Safe: NuriGO West, window room",
+   "grid": "G6",
+   "x": 64.688,
+   "y": 61.0,
+   "note": "Bright room with a big window, west of the NuriGO West shop safe. We saw it opened once in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-30",
+   "category": "safe",
+   "name": "Safe: The Grid, deposit box room",
+   "grid": "G6",
+   "x": 65.0,
+   "y": 62.148,
+   "note": "Dark room with a wall of deposit boxes on the west edge of The Grid. We saw it opened twice in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-31",
+   "category": "safe",
+   "name": "Safe: Wolves Stadium, office",
+   "grid": "G7",
+   "x": 65.694,
+   "y": 72.926,
+   "note": "Dark office with a wall of deposit boxes, a few buildings from the stadium. We saw it opened 8 times in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-32",
+   "category": "safe",
+   "name": "Safe: Imjin Farmland, storeroom",
+   "grid": "D8",
+   "x": 33.16,
+   "y": 79.778,
+   "note": "Storeroom with crates on a shelf in the middle building of the Imjin Farmland block, next to the farmhouse safe. We saw it opened once in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-33",
+   "category": "safe",
+   "name": "Safe: Cheongun Village, tiled room",
+   "grid": "F4",
+   "x": 52.083,
+   "y": 46.148,
+   "note": "Room with teal wall tiles in Cheongun Village, south of the main road. We saw it opened once in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-34",
+   "category": "safe",
+   "name": "Safe: Haneul Nuclear Reactor, inside",
+   "grid": "I4",
+   "x": 81.806,
+   "y": 45.185,
+   "note": "Office with a printer inside the reactor fence, in the radiation zone. Bring radiation gear. We saw it opened once in DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "lost-supply-drop-11",
+   "category": "drop",
+   "name": "Lost Supply Drop E4",
+   "grid": "E4",
+   "x": 41.771,
+   "y": 46.074,
+   "note": "A fixed Lost Supply Drop spot. Not every spot has a drop in every match. Look for red smoke and an orange parachute. Cheongun Outskirts, in the dead tree next to the burnt-out tank below the watchtower. Seen on video."
+  },
+  {
+   "id": "x01-entrance",
+   "category": "x01",
+   "name": "X01 entrance",
+   "grid": "B0",
+   "x": 20.903,
+   "y": 2.037,
+   "note": "Freight elevator to X01. Press the ENGAGE button at the gate, then hold to enter X01."
+  },
+  {
+   "id": "bwlocker-1",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Chang-san Air Base",
+   "grid": "A5",
+   "x": 7.118,
+   "y": 55.333,
+   "note": "We saw a Basic Weapons Locker opened here twice in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-2",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Re-Education Center",
+   "grid": "A7",
+   "x": 9.201,
+   "y": 78.111,
+   "note": "We saw a Basic Weapons Locker opened here once in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-3",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: North Korean Wilderness",
+   "grid": "A7",
+   "x": 11.111,
+   "y": 71.852,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-4",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: 14th Political Prison",
+   "grid": "B2",
+   "x": 21.354,
+   "y": 26.333,
+   "note": "We saw a Basic Weapons Locker opened here once in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-5",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Compound Foxtrot",
+   "grid": "B4",
+   "x": 16.84,
+   "y": 46.444,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-6",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Deadtown",
+   "grid": "B7",
+   "x": 17.5,
+   "y": 75.519,
+   "note": "We saw a Basic Weapons Locker opened here 8 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-7",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Hanrim Village",
+   "grid": "C2",
+   "x": 30.139,
+   "y": 24.593,
+   "note": "We saw a Basic Weapons Locker opened here once in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-8",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: North Korean Wilderness",
+   "grid": "C4",
+   "x": 29.549,
+   "y": 39.778,
+   "note": "We saw a Basic Weapons Locker opened here 4 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-9",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Pyeonghwa Village",
+   "grid": "C5",
+   "x": 28.264,
+   "y": 48.741,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-10",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Pyeonghwa Village",
+   "grid": "C5",
+   "x": 30.556,
+   "y": 48.556,
+   "note": "We saw a Basic Weapons Locker opened here 5 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-11",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Deadtown",
+   "grid": "C7",
+   "x": 23.056,
+   "y": 75.222,
+   "note": "We saw a Basic Weapons Locker opened here once in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-12",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Deadtown",
+   "grid": "C7",
+   "x": 24.201,
+   "y": 73.852,
+   "note": "We saw a Basic Weapons Locker opened here 4 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-13",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Revolution Dam",
+   "grid": "D3",
+   "x": 32.465,
+   "y": 31.815,
+   "note": "We saw a Basic Weapons Locker opened here twice in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-14",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Revolution Dam",
+   "grid": "D3",
+   "x": 36.111,
+   "y": 28.444,
+   "note": "We saw a Basic Weapons Locker opened here twice in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-15",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Compound Charlie",
+   "grid": "D5",
+   "x": 37.882,
+   "y": 49.556,
+   "note": "We saw a Basic Weapons Locker opened here 16 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-16",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Cheongun Village",
+   "grid": "E4",
+   "x": 49.688,
+   "y": 42.778,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-17",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Cheonwang Peak Array",
+   "grid": "E6",
+   "x": 49.063,
+   "y": 66.593,
+   "note": "We saw a Basic Weapons Locker opened here 16 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-18",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Compound Alpha",
+   "grid": "E7",
+   "x": 45.972,
+   "y": 77.667,
+   "note": "We saw a Basic Weapons Locker opened here 13 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-19",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Cheongun Village",
+   "grid": "F4",
+   "x": 51.667,
+   "y": 43.593,
+   "note": "We saw a Basic Weapons Locker opened here once in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-20",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Heavenly Luck Casino",
+   "grid": "F4",
+   "x": 55.347,
+   "y": 43.963,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-21",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Compound Bravo",
+   "grid": "F8",
+   "x": 52.882,
+   "y": 84.407,
+   "note": "We saw a Basic Weapons Locker opened here 24 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-22",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: The Grid",
+   "grid": "G6",
+   "x": 64.132,
+   "y": 64.593,
+   "note": "We saw a Basic Weapons Locker opened here twice in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-23",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: NuriGO Mall",
+   "grid": "H5",
+   "x": 72.292,
+   "y": 58.63,
+   "note": "We saw a Basic Weapons Locker opened here 3 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-24",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Compound Delta",
+   "grid": "H5",
+   "x": 76.563,
+   "y": 52.852,
+   "note": "We saw a Basic Weapons Locker opened here 44 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-25",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: NuriGO Mall",
+   "grid": "H6",
+   "x": 70.104,
+   "y": 62.37,
+   "note": "We saw a Basic Weapons Locker opened here twice in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-26",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: NuriGO Mall",
+   "grid": "H6",
+   "x": 71.528,
+   "y": 58.815,
+   "note": "We saw a Basic Weapons Locker opened here 5 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-27",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Songdo Wharf",
+   "grid": "I6",
+   "x": 80.243,
+   "y": 66.852,
+   "note": "We saw a Basic Weapons Locker opened here 8 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "bwlocker-28",
+   "category": "bwlocker",
+   "name": "Basic Weapons Locker: Songdo Wharf",
+   "grid": "I7",
+   "x": 80.59,
+   "y": 71.185,
+   "note": "We saw a Basic Weapons Locker opened here 6 times in DMZ gameplay. Basic Weapons Lockers never gave us a Legendary weapon, an Epic one in about 1 in 18, and a weapon manual only once in 164."
+  },
+  {
+   "id": "chem-1",
+   "category": "chem",
+   "name": "Chemical Storage: Eun Pond",
+   "grid": "A5",
+   "x": 10.486,
+   "y": 51.259,
+   "note": "We saw this Chemical Storage opened 9 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-2",
+   "category": "chem",
+   "name": "Chemical Storage: Chang-san Air Base",
+   "grid": "B5",
+   "x": 15.937,
+   "y": 56.741,
+   "note": "We saw this Chemical Storage opened 3 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-3",
+   "category": "chem",
+   "name": "Chemical Storage: Chang-san Air Base",
+   "grid": "B5",
+   "x": 16.111,
+   "y": 55.63,
+   "note": "We saw this Chemical Storage opened 22 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-4",
+   "category": "chem",
+   "name": "Chemical Storage: Admin Complex No. 2",
+   "grid": "B5",
+   "x": 16.563,
+   "y": 56.185,
+   "note": "We saw this Chemical Storage opened 6 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-5",
+   "category": "chem",
+   "name": "Chemical Storage: Chang-san Air Base",
+   "grid": "B6",
+   "x": 13.993,
+   "y": 59.556,
+   "note": "We saw this Chemical Storage opened twice in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-6",
+   "category": "chem",
+   "name": "Chemical Storage: Chang-san Air Base",
+   "grid": "B6",
+   "x": 14.618,
+   "y": 59.815,
+   "note": "We saw this Chemical Storage opened twice in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-7",
+   "category": "chem",
+   "name": "Chemical Storage: Deadtown",
+   "grid": "B7",
+   "x": 17.604,
+   "y": 73.593,
+   "note": "We saw this Chemical Storage opened 3 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-8",
+   "category": "chem",
+   "name": "Chemical Storage: The Citadel Prison Yard",
+   "grid": "C3",
+   "x": 22.917,
+   "y": 31.778,
+   "note": "We saw this Chemical Storage opened 3 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-9",
+   "category": "chem",
+   "name": "Chemical Storage: Pyeonghwa Village",
+   "grid": "C4",
+   "x": 30.069,
+   "y": 46.444,
+   "note": "We saw this Chemical Storage opened 4 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-10",
+   "category": "chem",
+   "name": "Chemical Storage: Tong-il Village",
+   "grid": "D4",
+   "x": 36.076,
+   "y": 38.926,
+   "note": "We saw this Chemical Storage opened 6 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-11",
+   "category": "chem",
+   "name": "Chemical Storage: Cheongun Outskirts",
+   "grid": "D5",
+   "x": 40.625,
+   "y": 52.889,
+   "note": "We saw this Chemical Storage opened 20 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-12",
+   "category": "chem",
+   "name": "Chemical Storage: Imjin Farmland",
+   "grid": "D8",
+   "x": 34.792,
+   "y": 87.222,
+   "note": "We saw this Chemical Storage opened once in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-13",
+   "category": "chem",
+   "name": "Chemical Storage: Cheongun Village",
+   "grid": "E4",
+   "x": 49.826,
+   "y": 48.074,
+   "note": "We saw this Chemical Storage opened 11 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-14",
+   "category": "chem",
+   "name": "Chemical Storage: Imjin Farmland",
+   "grid": "E7",
+   "x": 44.167,
+   "y": 71.593,
+   "note": "We saw this Chemical Storage opened 4 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-15",
+   "category": "chem",
+   "name": "Chemical Storage: Cheongun Village",
+   "grid": "F4",
+   "x": 51.736,
+   "y": 47.852,
+   "note": "We saw this Chemical Storage opened 24 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-16",
+   "category": "chem",
+   "name": "Chemical Storage: Mirae General Hospital",
+   "grid": "F5",
+   "x": 57.535,
+   "y": 54.815,
+   "note": "We saw this Chemical Storage opened once in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-17",
+   "category": "chem",
+   "name": "Chemical Storage: Wolves Stadium",
+   "grid": "F7",
+   "x": 57.431,
+   "y": 76.148,
+   "note": "We saw this Chemical Storage opened 12 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-18",
+   "category": "chem",
+   "name": "Chemical Storage: Reactor 01",
+   "grid": "H4",
+   "x": 77.5,
+   "y": 43.778,
+   "note": "We saw this Chemical Storage opened 15 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-19",
+   "category": "chem",
+   "name": "Chemical Storage: Haneul Nuclear Reactor",
+   "grid": "H4",
+   "x": 77.5,
+   "y": 44.852,
+   "note": "We saw this Chemical Storage opened once in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-20",
+   "category": "chem",
+   "name": "Chemical Storage: Reactor 01",
+   "grid": "H4",
+   "x": 78.125,
+   "y": 43.148,
+   "note": "We saw this Chemical Storage opened 7 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-21",
+   "category": "chem",
+   "name": "Chemical Storage: Reactor 02",
+   "grid": "H4",
+   "x": 78.542,
+   "y": 40.37,
+   "note": "We saw this Chemical Storage opened 3 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-22",
+   "category": "chem",
+   "name": "Chemical Storage: NuriGO Mall",
+   "grid": "H5",
+   "x": 70.903,
+   "y": 56.889,
+   "note": "We saw this Chemical Storage opened 13 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-23",
+   "category": "chem",
+   "name": "Chemical Storage: NuriGO Mall",
+   "grid": "H6",
+   "x": 70.104,
+   "y": 62.407,
+   "note": "We saw this Chemical Storage opened 5 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-24",
+   "category": "chem",
+   "name": "Chemical Storage: NuriGO East",
+   "grid": "H6",
+   "x": 74.688,
+   "y": 63.111,
+   "note": "We saw this Chemical Storage opened 5 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-25",
+   "category": "chem",
+   "name": "Chemical Storage: Reactor 02",
+   "grid": "I4",
+   "x": 79.306,
+   "y": 41.704,
+   "note": "We saw this Chemical Storage opened 34 times in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-26",
+   "category": "chem",
+   "name": "Chemical Storage: Haneul Nuclear Reactor",
+   "grid": "I4",
+   "x": 80.104,
+   "y": 43.111,
+   "note": "We saw this Chemical Storage opened twice in DMZ gameplay. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "chem-27",
+   "category": "chem",
+   "name": "Chemical Storage: Hazard Storehouse",
+   "grid": "I5",
+   "x": 81.042,
+   "y": 50.481,
+   "note": "Two Chemical Storages in the Hazard Storehouse at the Haneul Nuclear Reactor, a locked room that needs the Hazard Storehouse key. Found on our own run. Chemical Storage gives about 20 Chemicals per cabinet, among the most of any container, and it is the best container for an Irradiated Container, about 1 in 26."
+  },
+  {
+   "id": "wlocker-1",
+   "category": "wlocker",
+   "name": "Weapons Locker: The Citadel",
+   "grid": "B3",
+   "x": 20.313,
+   "y": 32.889,
+   "note": "We saw a Weapons Locker opened here once in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-2",
+   "category": "wlocker",
+   "name": "Weapons Locker: The Citadel",
+   "grid": "B3",
+   "x": 20.799,
+   "y": 36.222,
+   "note": "We saw a Weapons Locker opened here once in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-3",
+   "category": "wlocker",
+   "name": "Weapons Locker: Admin Complex No. 2",
+   "grid": "B5",
+   "x": 15.799,
+   "y": 58.63,
+   "note": "We saw a Weapons Locker opened here 3 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-4",
+   "category": "wlocker",
+   "name": "Weapons Locker: The Armory",
+   "grid": "B6",
+   "x": 14.236,
+   "y": 63.259,
+   "note": "We saw a Weapons Locker opened here 5 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-5",
+   "category": "wlocker",
+   "name": "Weapons Locker: Admin Complex No. 2",
+   "grid": "B6",
+   "x": 14.41,
+   "y": 62.296,
+   "note": "We saw a Weapons Locker opened here 7 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-6",
+   "category": "wlocker",
+   "name": "Weapons Locker: Leader's Secure Bunker",
+   "grid": "B6",
+   "x": 15.035,
+   "y": 60.926,
+   "note": "We saw a Weapons Locker opened here once in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-7",
+   "category": "wlocker",
+   "name": "Weapons Locker: The Armory",
+   "grid": "B6",
+   "x": 15.104,
+   "y": 62.444,
+   "note": "We saw a Weapons Locker opened here 15 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-8",
+   "category": "wlocker",
+   "name": "Weapons Locker: Admin Complex No. 2",
+   "grid": "B6",
+   "x": 15.382,
+   "y": 63.37,
+   "note": "We saw a Weapons Locker opened here 8 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-9",
+   "category": "wlocker",
+   "name": "Weapons Locker: Deadtown",
+   "grid": "B7",
+   "x": 17.396,
+   "y": 75.593,
+   "note": "We saw a Weapons Locker opened here 7 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-10",
+   "category": "wlocker",
+   "name": "Weapons Locker: Re-Education Center",
+   "grid": "B7",
+   "x": 18.576,
+   "y": 73.0,
+   "note": "We saw a Weapons Locker opened here 5 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-11",
+   "category": "wlocker",
+   "name": "Weapons Locker: Rice Mill",
+   "grid": "D8",
+   "x": 37.326,
+   "y": 81.333,
+   "note": "We saw a Weapons Locker opened here twice in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-12",
+   "category": "wlocker",
+   "name": "Weapons Locker: Hoesik Supply Room",
+   "grid": "D8",
+   "x": 38.646,
+   "y": 85.37,
+   "note": "We saw a Weapons Locker opened here 6 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-13",
+   "category": "wlocker",
+   "name": "Weapons Locker: Cheongun Village",
+   "grid": "E4",
+   "x": 49.583,
+   "y": 42.704,
+   "note": "We saw a Weapons Locker opened here 3 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-14",
+   "category": "wlocker",
+   "name": "Weapons Locker: Heavenly Luck Casino",
+   "grid": "F4",
+   "x": 55.035,
+   "y": 43.963,
+   "note": "We saw a Weapons Locker opened here 20 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-15",
+   "category": "wlocker",
+   "name": "Weapons Locker: Heavenly Luck Casino",
+   "grid": "F4",
+   "x": 55.729,
+   "y": 43.407,
+   "note": "We saw a Weapons Locker opened here 3 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-16",
+   "category": "wlocker",
+   "name": "Weapons Locker: Heavenly Luck Casino",
+   "grid": "F4",
+   "x": 56.875,
+   "y": 44.0,
+   "note": "We saw a Weapons Locker opened here 6 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-17",
+   "category": "wlocker",
+   "name": "Weapons Locker: The Grid",
+   "grid": "G6",
+   "x": 64.306,
+   "y": 65.148,
+   "note": "We saw a Weapons Locker opened here 3 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-18",
+   "category": "wlocker",
+   "name": "Weapons Locker: Netshin Tech Complex",
+   "grid": "G6",
+   "x": 65.59,
+   "y": 65.667,
+   "note": "We saw a Weapons Locker opened here 8 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-19",
+   "category": "wlocker",
+   "name": "Weapons Locker: Hanex Bank",
+   "grid": "G6",
+   "x": 69.097,
+   "y": 66.481,
+   "note": "We saw a Weapons Locker opened here 4 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-20",
+   "category": "wlocker",
+   "name": "Weapons Locker: Wolves Stadium",
+   "grid": "G7",
+   "x": 63.819,
+   "y": 75.407,
+   "note": "We saw a Weapons Locker opened here once in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-21",
+   "category": "wlocker",
+   "name": "Weapons Locker: Compound Echo",
+   "grid": "G7",
+   "x": 68.125,
+   "y": 78.741,
+   "note": "We saw a Weapons Locker opened here 14 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-22",
+   "category": "wlocker",
+   "name": "Weapons Locker: Reactor 02",
+   "grid": "H4",
+   "x": 78.576,
+   "y": 41.481,
+   "note": "We saw a Weapons Locker opened here once in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-23",
+   "category": "wlocker",
+   "name": "Weapons Locker: Compound Delta",
+   "grid": "H5",
+   "x": 76.597,
+   "y": 53.074,
+   "note": "We saw a Weapons Locker opened here 4 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-24",
+   "category": "wlocker",
+   "name": "Weapons Locker: NuriGO Mall",
+   "grid": "H6",
+   "x": 72.222,
+   "y": 62.815,
+   "note": "We saw a Weapons Locker opened here twice in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "wlocker-25",
+   "category": "wlocker",
+   "name": "Weapons Locker: Songdo Wharf",
+   "grid": "I6",
+   "x": 80.139,
+   "y": 66.815,
+   "note": "We saw a Weapons Locker opened here 8 times in DMZ gameplay. Weapons Lockers gave a Legendary weapon in about 1 in 22 and a weapon manual in about 1 in 22, the best odds of any regular container."
+  },
+  {
+   "id": "bounty-station-cheongun",
+   "category": "bounty",
+   "name": "Bounty Station: Cheongun Village",
+   "grid": "F4",
+   "x": 51.458,
+   "y": 45.222,
+   "note": "Bounty station on a rooftop on the west side of Cheongun Village, marked with a money bag and a skull on the tac map. Pay off your bounty or see the Wanted players in your match here."
+  },
+  {
+   "id": "bounty-station-nurigo-east",
+   "category": "bounty",
+   "name": "Bounty Station: East of The Grid",
+   "grid": "H6",
+   "x": 73.576,
+   "y": 65.0,
+   "note": "Bounty station by NuriGO East, next to The Grid, marked with a money bag and a skull on the tac map."
+  },
+  {
+   "id": "sam-site-f7-wolves-stadium",
+   "category": "sam",
+   "name": "SAM Site: Wolves Stadium",
+   "grid": "F7",
+   "x": 56.424,
+   "y": 78.815,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-f5-cheongun-village",
+   "category": "sam",
+   "name": "SAM Site: Cheongun Village",
+   "grid": "F5",
+   "x": 52.812,
+   "y": 50.852,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-h4-haneul-nuclear-reactor",
+   "category": "sam",
+   "name": "SAM Site: Haneul Nuclear Reactor",
+   "grid": "H4",
+   "x": 76.389,
+   "y": 44.704,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-g7-wolves-stadium",
+   "category": "sam",
+   "name": "SAM Site: Wolves Stadium",
+   "grid": "G7",
+   "x": 60.59,
+   "y": 72.741,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-h5-nurigo-mall",
+   "category": "sam",
+   "name": "SAM Site: NuriGo Mall",
+   "grid": "H5",
+   "x": 70.486,
+   "y": 58.0,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-c3-14th-political-prison",
+   "category": "sam",
+   "name": "SAM Site: 14th Political Prison",
+   "grid": "C3",
+   "x": 22.639,
+   "y": 35.37,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-c8-imjin-farmland",
+   "category": "sam",
+   "name": "SAM Site: Imjin Farmland",
+   "grid": "C8",
+   "x": 29.306,
+   "y": 79.148,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-h8-south-island",
+   "category": "sam",
+   "name": "SAM Site: South Island",
+   "grid": "H8",
+   "x": 76.007,
+   "y": 86.037,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-i7-songdo-wharf",
+   "category": "sam",
+   "name": "SAM Site: Songdo Wharf",
+   "grid": "I7",
+   "x": 82.708,
+   "y": 71.63,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-b7-deadtown",
+   "category": "sam",
+   "name": "SAM Site: Deadtown",
+   "grid": "B7",
+   "x": 15.104,
+   "y": 74.444,
+   "note": "SAM site, marked with a missile launcher on the tac map. Capture one for a side op."
+  },
+  {
+   "id": "sam-site-g6-hanex-bank",
+   "category": "sam",
+   "name": "SAM Site: Hanex Bank",
+   "grid": "G6",
+   "x": 69.028,
+   "y": 66.37,
+   "note": "SAM site on the roof of Hanex Bank in The Grid. Capture it for a side op. It shoots down Deathstalkers, we took down three from this roof."
+  },
+  {
+   "id": "ammo-and-armor-cache-g5",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "G5",
+   "x": 61.632,
+   "y": 51.593,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "ammo-and-armor-cache-f6",
+   "category": "ammo",
+   "name": "Ammo and Armor Cache",
+   "grid": "F6",
+   "x": 50.556,
+   "y": 68.074,
+   "note": "Refill your ammo and pick up armor plates. The cache needs a cooldown after you use it."
+  },
+  {
+   "id": "clinic-h5",
+   "category": "clinic",
+   "name": "Clinic",
+   "grid": "H5",
+   "x": 71.111,
+   "y": 56.889,
+   "note": "Clinic, marked with the clinic icon on the tac map. DMZ Orders page 2 asks you to head to one."
+  },
+  {
+   "id": "bounty-station-d8",
+   "category": "bounty",
+   "name": "Bounty Station: Namjin Riverside",
+   "grid": "D8",
+   "x": 39.375,
+   "y": 84.556,
+   "note": "Bounty station near Namjin Riverside, marked with a money bag and a skull on the tac map."
+  },
+  {
+   "id": "bounty-station-b5",
+   "category": "bounty",
+   "name": "Bounty Station: Chang-san Air Base",
+   "grid": "B5",
+   "x": 18.854,
+   "y": 54.37,
+   "note": "Bounty station near Chang-san Air Base, marked with a money bag and a skull on the tac map."
+  },
+  {
+   "id": "stronghold-mirae-general-hospital",
+   "category": "fort",
+   "name": "Mirae General Hospital Stronghold",
+   "grid": "F5",
+   "x": 58.299,
+   "y": 55.444,
+   "note": "The tac map marks Mirae General Hospital as a stronghold, with its own castle icon."
+  },
+  {
+   "id": "stronghold-nurigo-mall",
+   "category": "fort",
+   "name": "NuriGO Mall Stronghold",
+   "grid": "H6",
+   "x": 71.181,
+   "y": 61.926,
+   "note": "The tac map marks NuriGO Mall as a stronghold, with its own castle icon."
+  },
+  {
+   "id": "stronghold-cheonwang-peak-array",
+   "category": "fort",
+   "name": "Cheonwang Peak Array Stronghold",
+   "grid": "E6",
+   "x": 50.208,
+   "y": 67.704,
+   "note": "The tac map marks the Cheonwang Peak Array summit as a stronghold, with its own castle icon."
+  },
+  {
+   "id": "spawn-1",
+   "category": "spawn",
+   "name": "Spawn 1: Jayon Warehouses",
+   "grid": "B1",
+   "x": 14.236,
+   "y": 13.815,
+   "note": "Spawn 1, far north-west corner, by the warehouses. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-2",
+   "category": "spawn",
+   "name": "Spawn 2: North Fork Hajin River",
+   "grid": "C1",
+   "x": 24.097,
+   "y": 16.667,
+   "note": "Spawn 2, riverbank below the west border crossing. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-3",
+   "category": "spawn",
+   "name": "Spawn 3: Revolution Dam",
+   "grid": "D2",
+   "x": 37.257,
+   "y": 26.815,
+   "note": "Spawn 3, on the dam road. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-4",
+   "category": "spawn",
+   "name": "Spawn 4: Tong-il Village",
+   "grid": "D3",
+   "x": 39.965,
+   "y": 36.963,
+   "note": "Spawn 4, west side of the village. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-5",
+   "category": "spawn",
+   "name": "Spawn 5: Russian Border Crossing",
+   "grid": "E4",
+   "x": 46.736,
+   "y": 40.074,
+   "note": "Spawn 5, Cheongun Outskirts, south of the bridge. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-6",
+   "category": "spawn",
+   "name": "Spawn 6: Hajin River",
+   "grid": "G4",
+   "x": 61.076,
+   "y": 40.407,
+   "note": "Spawn 6, in the shallow water north of Cheongun Village. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-7",
+   "category": "spawn",
+   "name": "Spawn 7: Oamsik Turtle Islands",
+   "grid": "I5",
+   "x": 82.118,
+   "y": 54.519,
+   "note": "Spawn 7, shore below the reactor peninsula. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-8",
+   "category": "spawn",
+   "name": "Spawn 8: Shoreline Station",
+   "grid": "I6",
+   "x": 83.542,
+   "y": 63.852,
+   "note": "Spawn 8, east coast, by the station. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-9",
+   "category": "spawn",
+   "name": "Spawn 9: Songdo Pier",
+   "grid": "I7",
+   "x": 83.75,
+   "y": 77.259,
+   "note": "Spawn 9, east coast, north of the pier. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-10",
+   "category": "spawn",
+   "name": "Spawn 10: South Island",
+   "grid": "I9",
+   "x": 82.535,
+   "y": 90.926,
+   "note": "Spawn 10, south-east shore. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-11",
+   "category": "spawn",
+   "name": "Spawn 11: South Island",
+   "grid": "H9",
+   "x": 69.826,
+   "y": 94.815,
+   "note": "Spawn 11, south edge of the map. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-12",
+   "category": "spawn",
+   "name": "Spawn 12: Hajin River Heights",
+   "grid": "F9",
+   "x": 56.944,
+   "y": 92.667,
+   "note": "Spawn 12, south edge, below the Heights. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-13",
+   "category": "spawn",
+   "name": "Spawn 13: Namjin Riverside",
+   "grid": "E9",
+   "x": 46.597,
+   "y": 93.148,
+   "note": "Spawn 13, south edge, east of the riverside. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-14",
+   "category": "spawn",
+   "name": "Spawn 14: Namjin Riverside",
+   "grid": "D9",
+   "x": 32.778,
+   "y": 93.815,
+   "note": "Spawn 14, south edge, west of the riverside. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-15",
+   "category": "spawn",
+   "name": "Spawn 15: Deadtown",
+   "grid": "A8",
+   "x": 11.007,
+   "y": 84.185,
+   "note": "Spawn 15, south-west map edge, below Deadtown. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-16",
+   "category": "spawn",
+   "name": "Spawn 16: Deadtown",
+   "grid": "A7",
+   "x": 7.569,
+   "y": 70.556,
+   "note": "Spawn 16, west map edge, north-west of Deadtown. Dynamic Operations and Free Roam drop your squad on one of the 16 spawns along the edge of the map, and the game picks which one."
+  },
+  {
+   "id": "spawn-silent-ledger",
+   "category": "spawn",
+   "name": "Spawn: Operation Silent Ledger",
+   "grid": "F5",
+   "x": 50.764,
+   "y": 51.296,
+   "note": "Story mission spawn for Operation Silent Ledger, Cheongun Village. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "spawn-critical-extraction",
+   "category": "spawn",
+   "name": "Spawn: Operation Critical Extraction",
+   "grid": "G5",
+   "x": 67.465,
+   "y": 52.556,
+   "note": "Story mission spawn for Operation Critical Extraction, Expressway No. 1. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "spawn-fallen-ember",
+   "category": "spawn",
+   "name": "Spawn: Operation Fallen Ember",
+   "grid": "H5",
+   "x": 75.972,
+   "y": 55.556,
+   "note": "Story mission spawn for Operation Fallen Ember, Expressway No. 1, by the reactor. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "spawn-shopping-hacks",
+   "category": "spawn",
+   "name": "Spawn: Operation Shopping Hacks",
+   "grid": "H6",
+   "x": 70.069,
+   "y": 61.407,
+   "note": "Story mission spawn for Operation Shopping Hacks, inside the monorail car at NuriGO Mall. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "spawn-grid-assault",
+   "category": "spawn",
+   "name": "Spawn: Operation Grid Assault",
+   "grid": "G6",
+   "x": 68.542,
+   "y": 62.963,
+   "note": "Story mission spawn for Operation Grid Assault, an underground corridor in The Grid. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "spawn-iron-citadel",
+   "category": "spawn",
+   "name": "Spawn: Operation Iron Citadel",
+   "grid": "B7",
+   "x": 15.486,
+   "y": 69.333,
+   "note": "Story mission spawn for Operation Iron Citadel, a forest trail in the North Korean Wilderness. It is the same spot every time you play the mission."
+  },
+  {
+   "id": "hidden-cache-1",
+   "category": "hcache",
+   "name": "Hidden Cache: Eun Pond",
+   "grid": "A5",
+   "x": 10.694,
+   "y": 51.444,
+   "note": "We saw a Hidden Cache opened here 3 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-2",
+   "category": "hcache",
+   "name": "Hidden Cache: near Jayon Warehouses",
+   "grid": "B2",
+   "x": 18.368,
+   "y": 23.519,
+   "note": "We saw a Hidden Cache opened here 3 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-3",
+   "category": "hcache",
+   "name": "Hidden Cache: near Compound Foxtrot",
+   "grid": "B4",
+   "x": 12.535,
+   "y": 39.037,
+   "note": "We saw a Hidden Cache opened here twice in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-4",
+   "category": "hcache",
+   "name": "Hidden Cache: Deadtown",
+   "grid": "B7",
+   "x": 20.174,
+   "y": 72.185,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-5",
+   "category": "hcache",
+   "name": "Hidden Cache: near Re-Education Center",
+   "grid": "B8",
+   "x": 12.639,
+   "y": 80.074,
+   "note": "We saw a Hidden Cache opened here 3 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-6",
+   "category": "hcache",
+   "name": "Hidden Cache: near Re-Education Center",
+   "grid": "B8",
+   "x": 13.09,
+   "y": 86.444,
+   "note": "We saw a Hidden Cache opened here twice in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-7",
+   "category": "hcache",
+   "name": "Hidden Cache: Pyeonghwa Village",
+   "grid": "C5",
+   "x": 26.736,
+   "y": 52.074,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-8",
+   "category": "hcache",
+   "name": "Hidden Cache: Namjin Riverside",
+   "grid": "C6",
+   "x": 30.417,
+   "y": 62.037,
+   "note": "We saw a Hidden Cache opened here twice in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-9",
+   "category": "hcache",
+   "name": "Hidden Cache: Namjin Riverside",
+   "grid": "C8",
+   "x": 22.257,
+   "y": 82.296,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-10",
+   "category": "hcache",
+   "name": "Hidden Cache: near Rice Mill",
+   "grid": "C9",
+   "x": 30.694,
+   "y": 90.778,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-11",
+   "category": "hcache",
+   "name": "Hidden Cache: North Fork Hajin River",
+   "grid": "D3",
+   "x": 39.757,
+   "y": 36.074,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-12",
+   "category": "hcache",
+   "name": "Hidden Cache: Cheongun Outskirts",
+   "grid": "E4",
+   "x": 43.785,
+   "y": 45.185,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-13",
+   "category": "hcache",
+   "name": "Hidden Cache: Imjin Farmland",
+   "grid": "E8",
+   "x": 41.146,
+   "y": 79.222,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-14",
+   "category": "hcache",
+   "name": "Hidden Cache: near Compound Bravo",
+   "grid": "E8",
+   "x": 47.882,
+   "y": 88.37,
+   "note": "We saw a Hidden Cache opened here 3 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-15",
+   "category": "hcache",
+   "name": "Hidden Cache: Namjin Riverside",
+   "grid": "F4",
+   "x": 52.361,
+   "y": 38.407,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-16",
+   "category": "hcache",
+   "name": "Hidden Cache: Namjin Riverside",
+   "grid": "F4",
+   "x": 56.111,
+   "y": 39.222,
+   "note": "We saw a Hidden Cache opened here twice in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-17",
+   "category": "hcache",
+   "name": "Hidden Cache: near Mujin Pass",
+   "grid": "F5",
+   "x": 52.153,
+   "y": 56.444,
+   "note": "We saw a Hidden Cache opened here 3 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-18",
+   "category": "hcache",
+   "name": "Hidden Cache: near Mirae General Hospital",
+   "grid": "G5",
+   "x": 64.479,
+   "y": 53.704,
+   "note": "We saw a Hidden Cache opened here twice in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-19",
+   "category": "hcache",
+   "name": "Hidden Cache: Oamsik Turtle Island",
+   "grid": "I6",
+   "x": 84.549,
+   "y": 59.111,
+   "note": "We saw a Hidden Cache opened here once in the DMZ gameplay we checked."
+  },
+  {
+   "id": "hidden-cache-20",
+   "category": "hcache",
+   "name": "Hidden Cache: South Fork Hajin River",
+   "grid": "I8",
+   "x": 80.903,
+   "y": 79.222,
+   "note": "We saw a Hidden Cache opened here 5 times in the DMZ gameplay we checked."
+  },
+  {
+   "id": "bank-branch-the-grid",
+   "category": "bank",
+   "name": "Hanex Bank Branch: The Grid",
+   "grid": "G6",
+   "x": 65.417,
+   "y": 62.481,
+   "note": "Hanex Bank branch on the north edge of The Grid, across the street from NuriGO West. The front door needs the Downtown Branch Lobby Main key, but we also got in through the back of the building without it. The vault needs three things you can all find in the building: a car battery for the fuse box, the Bank Branch Vault Access card for the security door, and the code from a note."
+  },
+  {
+   "id": "bank-branch-cheongun-village",
+   "category": "bank",
+   "name": "Hanex Bank Branch: Cheongun Village",
+   "grid": "F4",
+   "x": 54.201,
+   "y": 47.778,
+   "note": "Hanex Bank branch in Cheongun Village. Our vault card lay on the floor behind the teller windows. The vault needs three things you can all find in the building: a car battery for the fuse box, the Bank Branch Vault Access card for the security door, and the code from a note."
+  },
+  {
+   "id": "bank-branch-wolves-stadium",
+   "category": "bank",
+   "name": "Hanex Bank Branch: Wolves Stadium",
+   "grid": "G8",
+   "x": 60.069,
+   "y": 79.926,
+   "note": "Hanex Bank branch just south of Wolves Stadium, next to the gas station. Our vault card lay on the teller counter, and the vault held at least $15,600 in loot. The vault needs three things you can all find in the building: a car battery for the fuse box, the Bank Branch Vault Access card for the security door, and the code from a note."
+  },
+  {
+   "id": "bank-branch-songdo-wharf",
+   "category": "bank",
+   "name": "Hanex Bank Branch: north Songdo Wharf",
+   "grid": "I7",
+   "x": 80.833,
+   "y": 68.889,
+   "note": "Hanex Bank branch in the north of Songdo Wharf. The vault needs three things you can all find in the building: a car battery for the fuse box, the Bank Branch Vault Access card for the security door, and the code from a note."
+  },
+  {
+   "id": "bank-branch-wolves-stadium-north",
+   "category": "bank",
+   "name": "Hanex Bank Branch: north of Wolves Stadium",
+   "grid": "G7",
+   "x": 65.451,
+   "y": 72.778,
+   "note": "Hanex Bank branch between The Grid and Wolves Stadium, the same building as the other branches, with two safes in front of a wall of deposit boxes. We saw those safes opened in 7 streams of DMZ gameplay video. The vault needs three things you can all find in the building: a car battery for the fuse box, the Bank Branch Vault Access card for the security door, and the code from a note."
+  },
+  {
+   "id": "safe-35",
+   "category": "safe",
+   "name": "Safe: Chang-san Air Base, hangar",
+   "grid": "B5",
+   "x": 17.222,
+   "y": 54.926,
+   "note": "Green safe in a hangar at Chang-san Air Base, next to red pipes. We saw it opened 5 times in 4 streams of DMZ gameplay video. Position registered from the minimap."
+  },
+  {
+   "id": "safe-36",
+   "category": "safe",
+   "name": "Safe: Mujin Pass",
+   "grid": "E6",
+   "x": 46.181,
+   "y": 59.185,
+   "note": "Safe in a house in Mujin Pass. We saw it opened 5 times in 3 streams of DMZ gameplay video, once for the Crack Safe side op. Position registered from the minimap."
+  },
+  {
+   "id": "hidden-room-heavenly-luck-casino",
+   "category": "hidden",
+   "name": "Heavenly Luck Casino Hidden Room",
+   "grid": "F4",
+   "x": 57.049,
+   "y": 44.259,
+   "note": "Hidden room behind a keypad, no key. The glass-fronted office in the cashier hall on the main floor of the Heavenly Luck Casino. The code changes every match. A red display on a desk inside shows it, and you can read it through the office window from the hall."
+  },
+  {
+   "id": "hidden-room-rice-mill",
+   "category": "hidden",
+   "name": "Rice Mill Hidden Room",
+   "grid": "D8",
+   "x": 37.292,
+   "y": 82.259,
+   "note": "Hidden room without a key, the room the game calls Comms Station Six, upstairs next to the silos. Its door is secured on the inside, so climb out of the window of the room next door, walk along the yellow roof walkway and go in through the open window."
   }
  ],
  "rarityColours": {

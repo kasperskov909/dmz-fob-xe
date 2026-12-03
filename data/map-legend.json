@@ -30,10 +30,88 @@
     "icon": "exfil"
   },
   {
-    "id": "printer",
-    "label": "3D Printer",
-    "colour": "#D9DEE4",
-    "icon": "printer"
+    "id": "spawn",
+    "label": "Spawns",
+    "colour": "#5FD37A",
+    "icon": "spawn"
+  },
+  {
+    "id": "compound",
+    "label": "Compounds",
+    "colour": "#C9B48A",
+    "icon": "compound"
+  },
+  {
+    "id": "bank",
+    "label": "Banks",
+    "colour": "#4FB37E",
+    "icon": "bank"
+  },
+  {
+    "id": "police",
+    "label": "Police Stations",
+    "colour": "#4B7BE5",
+    "icon": "police"
+  },
+  {
+    "id": "clinic",
+    "label": "Clinics",
+    "colour": "#3DBE7A",
+    "icon": "clinic"
+  },
+  {
+    "id": "fire",
+    "label": "Fire Stations",
+    "colour": "#E8642C",
+    "icon": "fire"
+  },
+  {
+    "id": "hunt",
+    "label": "Hunt Towers",
+    "colour": "#B07CFF",
+    "icon": "hunt"
+  },
+  {
+    "id": "sam",
+    "label": "SAM Sites",
+    "colour": "#F2994A",
+    "icon": "sam"
+  },
+  {
+    "id": "gas",
+    "label": "Gas Stations",
+    "colour": "#7FB2A0",
+    "icon": "gas"
+  },
+  {
+    "id": "chem",
+    "label": "Chemical Storage",
+    "colour": "#DDA60A",
+    "icon": "chem"
+  },
+  {
+    "id": "drop",
+    "label": "Lost Supply Drops",
+    "colour": "#FF8A1F",
+    "icon": "drop"
+  },
+  {
+    "id": "drone",
+    "label": "Crashed Drones",
+    "colour": "#7FD1E8",
+    "icon": "drone"
+  },
+  {
+    "id": "hidden",
+    "label": "Hidden Rooms",
+    "colour": "#E07BF0",
+    "icon": "hidden"
+  },
+  {
+    "id": "x01",
+    "label": "X01 Entrance",
+    "colour": "#FFD000",
+    "icon": "x01"
   },
   {
     "id": "bounty",
